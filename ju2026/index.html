@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Retrospectiva 2026 da Ju</title>
+<meta name="claude:search" content="Retrospectiva de 2026 do Instagram da Juliana Maia, Nutri APLV, feita pela Fradesign. São telas verticais coloridas com um dado por tela, para passar com toque, deslize ou setas, no estilo de um resumo de fim de ano (wrapped). Mostra visualizações, posts campeões, receitas, melhor dia e comunidade.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ed6d6b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#ed6d6b;--creme:#fdeead;--sol:#fdcc5e;--verde:#8ecaac;--ceu:#83cde1;--marinho:#4d5e8a;--tinta:#29345c;
+  --u:min(1vw,.5625dvh);--lado:calc(50vw - 50*var(--u))}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{font:500 16px/1.35 Ubuntu,"Trebuchet MS",sans-serif;color:var(--tinta);background:var(--coral);overflow:hidden}
+h1,h2,p,ol,ul{margin:0;padding:0;font-weight:inherit;list-style:none}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+#fita{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+#fita::-webkit-scrollbar{display:none}
+section{flex:none;width:100vw;height:100dvh;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;background:var(--f);color:var(--t);overflow:hidden;cursor:pointer}
+.palco{position:relative;width:100%;height:100%;overflow:hidden;background:var(--g);isolation:isolate;display:flex;justify-content:center}
+.col{position:relative;width:calc(100*var(--u));height:100%;padding:calc(17*var(--u)) calc(8*var(--u)) calc(9*var(--u));display:flex;flex-direction:column}
+@media(min-aspect-ratio:3/4){:root{--u:.52dvh;--lado:0px}.palco{width:calc(100*var(--u));height:calc(178*var(--u));border-radius:calc(6*var(--u))}#barra{top:calc(50dvh - 83*var(--u))!important}}
+.coral{--g:var(--coral);--f:#e25f5d;--t:#fff;--d:var(--creme)}
+.sol{--g:var(--sol);--f:#f6bf46;--t:var(--tinta);--d:var(--tinta)}
+.marinho{--g:var(--marinho);--f:#435280;--t:#fff;--d:var(--sol)}
+.verde{--g:var(--verde);--f:#7ebe9e;--t:var(--tinta);--d:var(--tinta)}
+.creme{--g:var(--creme);--f:#f8e492;--t:var(--tinta);--d:#d24d4b}
+.ceu{--g:var(--ceu);--f:#6fc0d6;--t:var(--tinta);--d:var(--tinta)}
+
+.l{font-size:calc(6*var(--u));line-height:1.25;text-wrap:balance}
+.l b,.p b{font-weight:700}
+.p{font-size:calc(5*var(--u));line-height:1.35;text-wrap:pretty}
+.m{font-size:max(13px,calc(3.7*var(--u)));line-height:1.35}
+.n{font-weight:700;color:var(--d);letter-spacing:-.045em;line-height:.92;white-space:nowrap;font-size:calc(var(--z,30)*var(--u));margin:calc(2*var(--u)) 0 calc(2.5*var(--u)) calc(-.6*var(--u))}
+.n small{font-size:.42em;letter-spacing:-.02em;margin-left:.15em}
+.letra{display:block;height:auto;fill:currentColor;overflow:visible}
+.arte{position:relative;flex:1;min-height:0}
+.fim{margin-top:auto}
+.folha{position:absolute;z-index:-1;border-radius:100% 0;background:var(--c)}
+.capa{display:block;border-radius:calc(9*var(--u)) 0;overflow:hidden;box-shadow:0 calc(2*var(--u)) calc(6*var(--u)) #29345c40}
+.capa img{width:100%}
+
+/* entrada */
+@keyframes sobe{from{opacity:0;transform:translateY(calc(6*var(--u)))}}
+@keyframes brota{from{scale:0}}
+@keyframes cresce{from{transform:scaleX(0)}}
+@keyframes ergue{from{transform:scaleY(0)}}
+@keyframes surge{from{opacity:0}}
+@keyframes pisca{0%,92%,100%{scale:1 1}96%{scale:1 .06}}
+@keyframes balanca{50%{rotate:4deg}}
+.anim section:not(.on) .r{opacity:0}
+.anim .on .r{animation:sobe .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.14s)}
+.anim .on .b{animation:brota .7s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(var(--i,0)*.1s)}
+
+/* barra e botões */
+#barra{position:fixed;z-index:5;top:max(calc(5*var(--u)),env(safe-area-inset-top,0px));left:50%;translate:-50% 0;width:calc(86*var(--u));display:flex;gap:calc(.8*var(--u));color:var(--bt,#fff)}
+#barra i{flex:1;height:calc(.9*var(--u));min-height:3px;border-radius:9px;background:currentColor;opacity:.3;transition:opacity .3s}
+#barra i.v{opacity:1}
+nav button{position:fixed;z-index:5;top:50%;translate:0 -50%;width:52px;height:52px;border:0;border-radius:50%;background:#fff;color:var(--tinta);cursor:pointer;display:none;place-items:center}
+nav button svg{width:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+nav button[disabled]{opacity:.35;cursor:default}
+#ant{left:calc(50% - 50*var(--u) - 76px)}#pro{right:calc(50% - 50*var(--u) - 76px)}
+@media(min-aspect-ratio:3/4) and (min-width:600px){nav button{display:grid}}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+
+/* 1 abertura */
+#s1 h1{font-size:calc(16.5*var(--u));font-weight:700;line-height:.98;letter-spacing:-.04em;margin-top:calc(3*var(--u))}
+#s1 .ju{position:absolute;bottom:0;left:auto;right:calc(-5*var(--u) - var(--lado));height:calc(98*var(--u));max-width:none;z-index:1}
+#s1 .marca{position:absolute;z-index:2;left:calc(-1*var(--lado));bottom:0;width:calc(62*var(--u) + var(--lado));height:calc(34*var(--u));background:#fff;border-radius:0 100% 0 0;transform-origin:0 100%;padding:calc(12*var(--u)) calc(27*var(--u)) 0 calc(6*var(--u) + var(--lado))}
+/* 2 olho */
+.olho{position:absolute;left:50%;top:50%;translate:-50% -50%;width:calc(116*var(--u))}
+.anim .on .palp{animation:pisca 4s 1s infinite;transform-origin:center;transform-box:fill-box}
+/* 4 folhas */
+.cem{display:grid;grid-template-columns:repeat(10,1fr);gap:calc(1.4*var(--u));margin:calc(3*var(--u)) 0;width:calc(80*var(--u))}
+.cem i{aspect-ratio:1;border-radius:100% 0;background:var(--coral)}
+.cem i.a{background:#ffffff80}
+.cem i:nth-child(even){border-radius:0 100%}
+/* 5 blocos */
+.blocos{display:flex;align-items:flex-end;gap:calc(3*var(--u));height:100%}
+.blocos div{flex:1;height:calc(var(--h)*1%);background:var(--c);color:var(--k);border-radius:calc(20*var(--u)) 0 0 0;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(3*var(--u));position:relative;transform-origin:bottom}
+.anim .on .blocos div{animation:ergue .8s calc(.3s + var(--i)*.15s) cubic-bezier(.2,.9,.2,1) both}
+.blocos b{font-size:calc(12*var(--u));line-height:1;letter-spacing:-.04em}
+.blocos .p{font-size:calc(4.3*var(--u))}.blocos .fora{border-radius:calc(4*var(--u)) 0 0 0}
+.blocos .fora span{position:absolute;bottom:calc(100% + 2*var(--u));left:0;color:var(--tinta);display:grid}
+/* 6 top 5 */
+.top{display:grid;gap:calc(2.2*var(--u));margin-top:calc(4*var(--u))}.col:has(.top){padding-bottom:calc(5.5*var(--u))}
+@media(max-height:620px){.col:has(.top) h2{font-size:calc(7.6*var(--u))!important}}
+.top a{display:grid;grid-template-columns:calc(19.5*var(--u)) 1fr;gap:calc(4*var(--u));align-items:center}
+.top img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 80%;border-radius:calc(6*var(--u)) 0}
+.top b{display:block;font-size:calc(4.6*var(--u));line-height:1.15}
+.top .v{display:flex;align-items:center;gap:calc(2*var(--u));margin-top:calc(1.6*var(--u));font-weight:700;font-size:calc(4.4*var(--u));color:var(--creme);white-space:nowrap}
+.top .v i{height:calc(3*var(--u));width:calc(var(--w)*.58%);background:var(--creme);border-radius:0 99px 99px 0;transform-origin:left}
+.anim .on .top .v i{animation:cresce .9s calc(.3s + var(--i)*.14s) cubic-bezier(.2,.9,.2,1) both}
+/* 9 livro */
+.livro{position:absolute;inset:calc(5*var(--u)) calc(-1*var(--u)) calc(1*var(--u)) 0;background:var(--coral);border-radius:calc(2*var(--u)) calc(7*var(--u)) calc(7*var(--u)) calc(2*var(--u));padding:calc(3*var(--u)) calc(3*var(--u)) calc(4*var(--u)) calc(7*var(--u));box-shadow:inset calc(3.5*var(--u)) 0 #cf5250}
+.livro ol{height:100%;background:#fff;border-radius:0 calc(5*var(--u)) calc(5*var(--u)) 0;padding:calc(6*var(--u)) calc(5*var(--u));display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 calc(1.2*var(--u)) #f3dcd0}
+.livro .letra{color:#d24d4b;width:calc(56*var(--u))}
+.livro a{display:flex;align-items:baseline;gap:calc(1.5*var(--u));font-size:calc(4.5*var(--u))}
+.livro a::before{content:"";order:1;flex:1;border-bottom:2px dotted #29345c66}
+.livro a b{order:2;font-size:calc(5.4*var(--u))}
+/* capas */
+.pilha .capa{position:absolute;inset:0;margin:auto;height:min(100%,calc(74*var(--u)));aspect-ratio:760/790;translate:0 var(--dy,0);rotate:var(--a,0deg)}
+.pilha .capa img{height:100%;object-fit:cover}
+/* 12 pontos */
+.gente{position:absolute;inset:0;width:100%;height:100%}
+/* 14 */
+.par{display:grid;gap:calc(3*var(--u));margin:calc(3*var(--u)) 0}
+.par div{display:grid;grid-template-columns:1fr auto;align-items:center;font-size:calc(4.6*var(--u));gap:calc(1*var(--u)) calc(3*var(--u))}
+.par i{grid-column:1/-1;height:calc(5*var(--u));border-radius:0 99px 99px 0;background:var(--c);width:calc(var(--w)*2.7%);transform-origin:left}
+.par b{font-size:calc(7*var(--u));line-height:1}
+.anim .on .par i{animation:cresce .9s .6s cubic-bezier(.2,.9,.2,1) both}
+.anim .on .pont{animation:gira 1.4s cubic-bezier(.3,1.2,.4,1) both;transform-origin:100px 100px}
+@keyframes gira{from{transform:rotate(-210deg)}}
+/* 17 */
+#s17 h2{font-size:calc(11.5*var(--u));font-weight:700;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+.fecho{position:absolute;z-index:-1;left:-50vw;width:calc(50vw + 100*var(--u));bottom:0;height:calc(82*var(--u));background:var(--creme);border-radius:0 100% 0 0;transform-origin:0 100%}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@page{size:1080px 1920px;margin:0}
+@media print{
+  :root{--u:10.8px;--lado:0px}html,body{height:auto;overflow:visible}*{animation:none!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #fita{display:block;height:auto;overflow:visible}
+  section{width:1080px;height:1920px;break-after:page;break-inside:avoid;display:block}section:last-child{break-after:auto}
+  .palco{width:1080px;height:1920px;border-radius:0;contain:strict}.anim section:not(.on) .r{opacity:1}
+  #barra,nav,.tela{display:none!important}.capa{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<div id="barra" aria-hidden="true"></div>
+<nav aria-label="Telas">
+<button id="ant" aria-label="Tela anterior"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+<button id="pro" aria-label="Próxima tela"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+</nav>
+
+<!-- data-c = entra também na versão enxuta (link terminado em #curta) -->
+<main id="fita" tabindex="0" aria-label="Retrospectiva 2026">
+
+<section id="s1" class="coral" data-c><div class="palco">
+<div class="col">
+<p class="l r">Sua retrospectiva</p>
+<h1 class="r" style="--i:1">Ju, seu 2026 foi grande.</h1>
+<div class="r" style="--i:3;color:var(--creme);width:calc(38*var(--u));margin-top:calc(4*var(--u))"><svg data-s="Vem ver"></svg></div>
+<i class="folha b" style="--c:var(--creme);--i:3;width:calc(116*var(--u));height:calc(104*var(--u));left:calc(-6*var(--u));bottom:calc(-14*var(--u))"></i>
+<i class="folha b" style="--c:var(--verde);--i:6;width:calc(15*var(--u));height:calc(15*var(--u));left:calc(24*var(--u));bottom:calc(52*var(--u))"></i>
+<i class="folha b" style="--c:var(--sol);--i:7;width:calc(12*var(--u));height:calc(12*var(--u));left:calc(8*var(--u));bottom:calc(60*var(--u));rotate:90deg"></i>
+<img class="ju r" style="--i:2" src="img/ju.png" alt="Juliana Maia">
+<div class="marca b" style="--i:8"><img src="img/logo-ju.png" alt="Juliana Maia Nutri APLV"></div>
+</div></div></section>
+
+<section class="sol" data-c><div class="palco"><div class="col">
+<p class="l r">Seu conteúdo foi visto</p>
+<p class="n r" style="--z:43;--i:1"><span data-n="7.9">7,9</span></p>
+<p class="l r" style="--i:2;font-weight:700;font-size:calc(11*var(--u));line-height:1;margin-top:calc(3*var(--u))">milhões de vezes</p>
+<div class="arte"><svg class="olho" viewBox="0 0 200 110" aria-hidden="true"><g class="palp"><path d="M4 55Q100-38 196 55 100 148 4 55Z" fill="#fff"/><circle cx="100" cy="55" r="38" fill="#ed6d6b"/><circle cx="100" cy="55" r="20" fill="#29345c"/><path d="M106 48q0-14 14-14 0 14-14 14Z" fill="#fdeead"/></g></svg></div>
+<p class="p r" style="--i:4">Isso dá cerca de <b>22 mil visualizações por dia</b>.</p>
+<p class="m r" style="--i:5;margin-top:calc(4*var(--u));font-size:max(12px,calc(3*var(--u)));font-weight:400">Dados de 1º de janeiro a 23 de dezembro de 2026.</p>
+</div></div></section>
+
+<section class="marinho" data-c><div class="palco"><div class="col">
+<p class="l r">E chegou a mais de</p>
+<p class="n r" style="--z:36;--i:1"><span data-n="759">759</span><small>mil</small></p>
+<p class="l r" style="--i:2;color:var(--d);font-weight:700;font-size:calc(11*var(--u));line-height:1">pessoas</p>
+<div class="arte"><svg id="estadio" class="r" style="--i:2;position:absolute;left:calc(-8*var(--u));width:calc(100*var(--u));height:100%" viewBox="0 0 400 300" aria-hidden="true"></svg></div>
+<p class="l r" style="--i:4">Daria para encher o Maracanã</p>
+<div class="r" style="--i:5;color:var(--sol);width:calc(72*var(--u));margin:calc(3*var(--u)) 0"><svg data-s="mais de 9 vezes"></svg></div>
+</div></div></section>
+
+<section class="verde"><div class="palco"><div class="col">
+<p class="l r">Dessas visualizações,</p>
+<p class="n r" style="--z:31;--i:1"><span data-n="6.5">6,5</span><small>milhões</small></p>
+<p class="l r" style="--i:2;font-weight:700;font-size:calc(8*var(--u));line-height:1.1;margin-bottom:calc(3*var(--u))">sem nenhum anúncio</p>
+<div class="cem" id="cem" aria-hidden="true"></div>
+<p class="p r fim" style="--i:4"><b>82 de cada 100 visualizações</b> foram orgânicas.</p>
+</div></div></section>
+
+<section class="creme"><div class="palco"><div class="col">
+<p class="l r">Em 2026, foram</p>
+<p class="n r" style="--z:44;--i:1"><span data-n="229">229</span></p>
+<p class="l r" style="--i:2">publicações.</p>
+<div class="arte" style="margin:calc(5*var(--u)) 0 calc(6*var(--u))"><div class="blocos">
+<div style="--h:100;--c:var(--coral);--k:#fff;--i:0"><b>123</b><span class="p">reels</span></div>
+<div style="--h:81.3;--c:var(--sol);--k:var(--tinta);--i:1"><b>100</b><span class="p">carrosséis</span></div>
+<div class="fora" style="--h:4.9;--c:var(--verde);--i:2"><span><b>6</b><span class="p" style="position:static">imagens estáticas</span></span></div>
+</div></div>
+<p class="p r" style="--i:5">Só de reels, são 95 minutos:</p>
+<div class="r" style="--i:6;color:var(--d);width:calc(66*var(--u));margin-top:calc(2.5*var(--u))"><svg data-s="quase um filme!"></svg></div>
+</div></div></section>
+
+<section class="coral" data-c><div class="palco"><div class="col">
+<h2 class="r" style="font-size:calc(11*var(--u));font-weight:700;line-height:1;letter-spacing:-.03em">Os 5 mais vistos do ano</h2>
+<ol class="top" id="top"></ol>
+<p class="m r fim" style="--i:7">Toque em um post para abrir no Instagram.</p>
+</div></div></section>
+
+<section class="sol" data-c><div class="palco"><div class="col">
+<p class="l r">O reel do ano tem só <b>8 segundos</b></p>
+<p class="n r" style="--z:35;--i:1"><span data-n="167">167</span><small>mil</small></p>
+<p class="l r" style="--i:2">visualizações.</p>
+<div class="arte pilha" style="margin:calc(5*var(--u)) 0">
+<i class="folha b" style="--c:var(--coral);--i:2;height:min(112%,calc(96*var(--u)));aspect-ratio:1;inset:0;margin:auto;translate:0 0"></i>
+<a class="capa r" style="--a:-4deg;--i:3" href="https://www.instagram.com/reel/DXPYmuEB011/" target="_blank" rel="noopener"><img src="img/meme.jpg" alt="Meme: quando eu digo que meu filho tem APLV e me falam que é só comprar leite zero lactose"></a></div>
+<p class="p r" style="--i:5">Foi o post <b>mais visto do ano sem nenhum anúncio</b>.</p>
+</div></div></section>
+
+<section class="verde" data-c><div class="palco"><div class="col">
+<p class="l r">A receita do ano foi salva</p>
+<p class="n r" style="--z:36;--i:1"><span data-n="2603">2.603</span></p>
+<p class="l r" style="--i:2">vezes. É o <b>post mais salvo de 2026</b>.</p>
+<div class="arte pilha" style="margin:calc(5*var(--u)) 0">
+<i class="folha b" style="--c:var(--creme);--i:2;height:min(112%,calc(96*var(--u)));aspect-ratio:1;inset:0;margin:auto;translate:0 0;rotate:90deg"></i>
+<a class="capa r" style="--a:3deg;--i:3" href="https://www.instagram.com/p/DUq6Yc2DvzM/" target="_blank" rel="noopener"><img src="img/pao.jpg" alt="Post da receita de pão de queijo sem leite, sem ovo e sem glúten"></a></div>
+<div class="r" style="--i:5;width:calc(80*var(--u))"><svg data-s="Mineira até no algoritmo"></svg></div>
+</div></div></section>
+
+<section class="creme"><div class="palco"><div class="col">
+<p class="l r">Já dá um livro: mais de</p>
+<p class="n r" style="--z:32;--i:1"><span data-n="40">40</span><small>receitas</small></p>
+<p class="p r" style="--i:2">Elas renderam <b>mais da metade</b> dos 32,6 mil salvamentos do ano.</p>
+<div class="arte r" style="--i:3"><div class="livro"><ol>
+<li><svg data-s="o livro de receitas da Ju"></svg></li>
+<li class="m">As mais salvas</li>
+<li><a href="https://www.instagram.com/p/DUq6Yc2DvzM/" target="_blank" rel="noopener">Pão de queijo <b>2.603</b></a></li>
+<li><a href="https://www.instagram.com/p/DggJyDCmMsC/" target="_blank" rel="noopener">Pavê de Natal <b>1.566</b></a></li>
+<li><a href="https://www.instagram.com/p/DV1jJUCmCr5/" target="_blank" rel="noopener">Bolo de aniversário <b>1.197</b></a></li>
+<li><a href="https://www.instagram.com/p/DUYx6vCDso4/" target="_blank" rel="noopener">Biscoito goiabinha <b>767</b></a></li>
+<li><a href="https://www.instagram.com/p/DhEJfK5GMOQ/" target="_blank" rel="noopener">Pudim de fim de ano <b>757</b></a></li>
+</ol></div></div>
+</div></div></section>
+
+<section class="marinho" data-c><div class="palco"><div class="col">
+<p class="l r">O post que mais correu</p>
+<div class="r" style="--i:1;color:var(--sol);width:calc(78*var(--u));margin:calc(3*var(--u)) 0 0"><svg data-s="de mãe em mãe"></svg></div>
+<div class="arte pilha" style="margin:calc(6*var(--u)) 0">
+<span class="capa b" style="--a:17deg;--i:6;opacity:.35"><img src="img/gripe.jpg" alt=""></span>
+<span class="capa b" style="--a:9deg;--i:4;opacity:.6"><img src="img/gripe.jpg" alt=""></span>
+<a class="capa b" style="--a:-2deg;--i:2" href="https://www.instagram.com/p/DdUrBiUGE24/" target="_blank" rel="noopener"><img src="img/gripe.jpg" alt="Post: parece gripe, mas pode ser APLV"></a></div>
+<p class="n r" style="--z:33;--i:4"><span data-n="2.6">2,6</span><small>mil</small></p>
+<p class="l r" style="--i:5">compartilhamentos, uma mãe avisando a outra.</p>
+</div></div></section>
+
+<section class="coral"><div class="palco"><div class="col">
+<p class="l r">O post mais amado do ano</p>
+<p class="n r" style="--z:38;--i:1"><span data-n="3.1">3,1</span><small>mil</small></p>
+<p class="l r" style="--i:2">curtidas.</p>
+<div class="arte pilha" style="margin:calc(4*var(--u)) 0">
+<svg class="b" style="--i:2;position:absolute;left:50%;top:50%;height:100%;translate:-50% -50%" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90C18 66 2 48 2 28 2 12 14 2 27 2c10 0 18 5 23 14C55 7 63 2 73 2c13 0 25 10 25 26 0 20-16 38-48 62Z" fill="#fdcc5e"/></svg>
+<a class="capa r" style="--a:-3deg;--i:3;height:min(66%,calc(52*var(--u)));--dy:-5%" href="https://www.instagram.com/p/DfS55E_G9c0/" target="_blank" rel="noopener"><img src="img/exagero-nov.jpg" alt="Post: não era exagero da mãe, era um bebê com APLV"></a></div>
+<p class="p r" style="--i:5">“Não era exagero da mãe.” Tanta gente precisava ouvir isso.</p>
+</div></div></section>
+
+<section class="ceu"><div class="palco"><div class="col">
+<p class="l r">Um único post trouxe</p>
+<p class="n r" style="--z:44;--i:1"><span data-n="926">926</span></p>
+<p class="l r" style="--i:2">pessoas novas para perto de você.</p>
+<div class="arte pilha" style="margin:calc(5*var(--u)) 0"><svg class="gente r" id="gente" style="--i:2" viewBox="0 0 320 290" aria-hidden="true"></svg>
+<a class="capa r" style="--a:-3deg;--i:4;height:min(66%,calc(50*var(--u)))" href="https://www.instagram.com/p/DXZ5gMqmLMD/" target="_blank" rel="noopener"><img src="img/sinal.jpg" alt="Post: é sinal de APLV e você nem sabe"></a></div>
+<p class="p r" style="--i:5">“É sinal de APLV e você nem sabe” também foi <b>o mais visto do ano</b>.</p>
+</div></div></section>
+
+<section class="sol" data-c><div class="palco"><div class="col">
+<p class="l r">A conversa do ano foi</p>
+<div class="r" style="--i:1;color:#c23f3d;width:calc(80*var(--u));margin-top:calc(3*var(--u))"><svg data-s="de mãe para mãe"></svg></div>
+<div class="arte pilha" style="margin:calc(6*var(--u)) 0">
+<svg class="b" style="--i:3;position:absolute;left:calc(-5*var(--u));top:0;width:calc(94*var(--u));height:104%" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c27 0 48 18 48 42S77 88 50 88c-6 0-12-1-17-3L10 97l4-23C6 67 2 57 2 46 2 22 23 4 50 4Z" fill="#fff"/></svg>
+<a class="capa r" style="--a:2deg;--i:3;height:min(64%,calc(52*var(--u)));--dy:-7%" href="https://www.instagram.com/reel/DaoNrxrhMxY/" target="_blank" rel="noopener"><img src="img/marcas.jpg" alt="Post colaborativo: marcas seguras para APLV"></a></div>
+<p class="n r" style="--z:38;--i:4"><span data-n="825">825</span></p>
+<p class="l r" style="--i:5">comentários no post colaborativo de marcas seguras.</p>
+</div></div></section>
+
+<section class="marinho"><div class="palco"><div class="col">
+<p class="l r">Seu dia e seu horário</p>
+<p class="n r" style="--z:14;--i:1;line-height:1.1">Terça, às 19h</p>
+<div class="arte"><svg class="r" style="--i:1;position:absolute;inset:0;width:100%;height:100%" viewBox="-4 -4 208 208" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#fdeead"/><g id="horas"></g><g class="pont"><path d="M100 100 L73 147" stroke="#ed6d6b" stroke-width="13" stroke-linecap="round"/></g><path d="M100 100V32" stroke="#29345c" stroke-width="8" stroke-linecap="round"/><circle cx="100" cy="100" r="9" fill="#29345c"/></svg></div>
+<p class="p r" style="--i:2">As terças do ano foram</p>
+<div class="par r" style="--i:3"><div>das suas publicações <b>21%</b><i style="--w:21;--c:var(--ceu)"></i></div><div>das suas visualizações <b>34%</b><i style="--w:34;--c:var(--sol)"></i></div></div>
+<p class="p r" style="--i:5"><b>4 dos 5 posts mais vistos do ano</b> saíram numa terça. E 79 posts foram ao ar na faixa das 19h.</p>
+</div></div></section>
+
+<section class="verde" data-c><div class="palco"><div class="col">
+<p class="l r">Hoje a sua comunidade tem</p>
+<p class="n r" style="--z:25.5;--i:1"><span data-n="263754">263.754</span></p>
+<p class="l r" style="--i:2">pessoas.</p>
+<p class="p r" style="--i:3;margin-top:calc(5*var(--u))">Só em 2026, <b>38 mil novas pessoas</b> chegaram.</p>
+<svg id="turma" style="position:absolute;left:0;bottom:0;width:100%;height:calc(100*var(--u))" viewBox="0 0 400 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</div></div></section>
+
+<section id="s17" class="coral" data-c><div class="palco"><div class="col">
+<h2 class="r">Por trás de cada número, uma mãe que se sentiu menos sozinha.</h2>
+<div class="fecho b" style="--i:3"></div>
+<div class="fim r" style="--i:6;color:var(--tinta)">
+<p class="l" style="font-weight:700;margin-bottom:calc(4*var(--u))">Obrigada por 2026.</p>
+<div style="width:calc(46*var(--u));color:#d24d4b"><svg data-s="Com carinho,"></svg></div>
+<img src="img/fradesign.png" alt="Fradesign" style="width:calc(66*var(--u));margin:calc(3*var(--u)) 0 0 calc(-3*var(--u))">
+</div>
+</div></div></section>
+</main>
+
+<script src="letras.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const cores = ['#ed6d6b', '#fdcc5e', '#fdeead', '#83cde1', '#ffffff'];
+
+/* Os 5 mais vistos: mude aqui para atualizar */
+const TOP = [
+  ['É sinal de APLV e você nem sabe', '21 de abril', 209.9, 'sinal', 'p/DXZ5gMqmLMD'],
+  ['Parece gripe… mas pode ser APLV', '15 de setembro', 199.5, 'gripe', 'p/DdUrBiUGE24'],
+  ['“É só comprar leite zero lactose”', '17 de abril', 167.0, 'meme', 'reel/DXPYmuEB011'],
+  ['Não era exagero da mãe', '3 de novembro', 160.5, 'exagero-nov', 'p/DfS55E_G9c0'],
+  ['Não era exagero da mãe', '1º de setembro', 147.5, 'exagero-set', 'p/DcetrpdFgy1'],
+];
+$('#top').innerHTML = TOP.map(([t, d, v, img, l], i) => `<li class="r" style="--i:${i + 1}"><a href="https://www.instagram.com/${l}/" target="_blank" rel="noopener"><img src="img/${img}.jpg" alt=""><div><b>${t}</b><span class="m">${d}</span><div class="v" style="--i:${i};--w:${v / 209.9 * 100}"><i></i>${v.toLocaleString('pt-BR', {minimumFractionDigits: 1})} mil</div></div></a></li>`).join('');
+
+/* lettering */
+for (const e of $$('svg[data-s]')) {
+  const l = LETRAS[e.dataset.s];
+  e.setAttribute('viewBox', `0 0 ${l.w} ${l.h}`); e.setAttribute('class', 'letra');
+  e.setAttribute('role', 'img'); e.setAttribute('aria-label', e.dataset.s);
+  e.innerHTML = `<path d="${l.d}"/>`;
+}
+/* desenhos */
+$('#cem').innerHTML = Array.from({length: 100}, (_, i) => `<i class="b${i > 81 ? ' a' : ''}" style="--i:${(i % 10 + (i / 10 | 0)) / 2 + 3}"></i>`).join('');
+let e = '<ellipse cx="200" cy="150" rx="196" ry="136" fill="#3a4874"/>';
+for (let a = 0; a < 9; a++) {
+  const rx = 104 + a * 10.6, ry = 60 + a * 8.6, q = Math.round(rx * .62);
+  for (let k = 0; k < q; k++) { const t = (k + (a % 2) / 2) / q * 6.2832; e += `<circle cx="${(200 + rx * Math.cos(t)).toFixed(1)}" cy="${(150 + ry * Math.sin(t)).toFixed(1)}" r="3.5" fill="${cores[(k * 7 + a * 3 + (k * k) % 5) % 5]}"/>`; }
+}
+e += '<ellipse cx="200" cy="150" rx="94" ry="51" fill="#6fb892"/><g fill="none" stroke="#fff" stroke-width="2"><rect x="138" y="119" width="124" height="62"/><path d="M200 119v62M138 135h15v30h-15M262 135h-15v30h15"/><ellipse cx="200" cy="150" rx="15" ry="12"/></g>';
+$('#estadio').innerHTML = e;
+let g = '';
+for (let i = 0; i < 926; i++) g += `<circle cx="${i % 32 * 10 + 5}" cy="${(i / 32 | 0) * 10 + 5}" r="3.4" fill="${['#29345c', '#fff', '#ed6d6b', '#fdeead'][(i * 5 + (i / 32 | 0) * 3 + i * i % 7) % 4]}"/>`;
+$('#gente').innerHTML = g;
+$('#horas').innerHTML = Array.from({length: 12}, (_, i) => `<path d="M100 10V${i % 3 ? 18 : 26}" transform="rotate(${i * 30} 100 100)" stroke="#29345c" stroke-width="5" stroke-linecap="round"/>`).join('');
+const pele = ['#f3c6a5', '#8a5a3c', '#e0a27a', '#5e3b28', '#f7d7bd', '#b87a50'], roupa = ['#ed6d6b', '#fdcc5e', '#4d5e8a', '#fdeead', '#83cde1'], cab = ['#3b2a22', '#7a4a2b', '#1f1a1c', '#c98d45'];
+let m = '', c = 0;
+for (let l = 0; l < 5; l++) for (let k = -1; k < 6; k++) {
+  const x = k * 80 + (l % 2 ? 40 : 0) + 20, y = 58 + l * 74, z = c++;
+  const h = cab[(z * 3 + l) % 4];
+  m += `<g class="b" style="--i:${l + 2};transform-origin:${x}px ${y + 90}px"><path d="M${x - 25} ${y + 14}V${y}a25 25 0 0 1 50 0V${y + 14 + (z % 3) * 7}q-25 12-50 ${-(z % 3) * 7}Z" fill="${h}"/><path d="M${x - 46} ${y + 130}q0-96 46-96t46 96Z" fill="${roupa[(z * 2 + l) % 5]}"/><path d="M${x - 8} ${y + 14}h16v18q-8 9-16 0Z" fill="${pele[z % 6]}"/><circle cx="${x}" cy="${y + 2}" r="19" fill="${pele[z % 6]}"/><path d="M${x - 19} ${y}q2-20 21-20t17 20q-14-3-19-11-6 9-19 11Z" fill="${h}"/><path d="M${x - 6} ${y + 8}q6 6 12 0" fill="none" stroke="#29345c" stroke-width="2" stroke-linecap="round"/></g>`;
+}
+$('#turma').innerHTML = m;
+
+/* versão enxuta: link terminado em #curta */
+if (location.hash === '#curta') $$('section:not([data-c])').forEach(s => s.remove());
+
+const fita = $('#fita'), telas = $$('section');
+$('#barra').innerHTML = telas.map(() => '<i></i>').join('');
+const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+if (!calmo) document.documentElement.classList.add('anim');
+let atual = 0;
+const alvo = +(location.hash.match(/^#tela-(\d+)$/) || [])[1];
+if (alvo) requestAnimationFrame(() => fita.scrollTo({left: (alvo - 1) * fita.clientWidth, behavior: 'instant'}));
+const vai = n => { n = Math.max(0, Math.min(telas.length - 1, n)); fita.scrollTo({left: n * fita.clientWidth, behavior: calmo ? 'auto' : 'smooth'}); };
+
+const conta = el => {
+  const f = +el.dataset.n, d = el.dataset.n.includes('.') ? 1 : 0, t0 = performance.now();
+  const txt = v => v.toLocaleString('pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always'});
+  const passo = t => { const p = Math.min(1, (t - t0) / 1300); el.textContent = txt(f * (1 - (1 - p) ** 4)); if (p < 1) requestAnimationFrame(passo); };
+  requestAnimationFrame(passo);
+};
+const olha = new IntersectionObserver(es => { for (const x of es) if (x.isIntersecting) {
+  const s = x.target; atual = telas.indexOf(s);
+  $$('#barra i').forEach((b, i) => b.classList.toggle('v', i <= atual));
+  $('#barra').style.setProperty('--bt', s.matches('.coral,.marinho') ? '#fff' : '#29345c');
+  $('#ant').disabled = !atual; $('#pro').disabled = atual === telas.length - 1;
+  if (!s.classList.contains('on')) { s.classList.add('on'); if (!calmo) $$('[data-n]', s).forEach(conta); }
+} }, {root: fita, threshold: .6});
+telas.forEach(s => olha.observe(s));
+
+$('#ant').onclick = () => vai(atual - 1);
+$('#pro').onclick = () => vai(atual + 1);
+fita.onclick = ev => { if (ev.target.closest('a,button')) return; vai(atual + (ev.clientX < innerWidth * .3 ? -1 : 1)); };
+addEventListener('keydown', ev => {
+  const k = {ArrowRight: 1, ' ': 1, PageDown: 1, ArrowLeft: -1, PageUp: -1}[ev.key];
+  if (!k || (ev.key === ' ' && ev.target.closest('a,button'))) return;
+  ev.preventDefault(); vai(atual + k);
+});
+addEventListener('resize', () => fita.scrollTo({left: atual * fita.clientWidth, behavior: 'instant'}));
+}
+</script>
+</body>
+</html>
