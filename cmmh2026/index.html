@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Retrospectiva 2026 do CMMH</title>
+<meta name="claude:search" content="Retrospectiva de 2026 do Centro Mineiro de Medicina Hiperbárica (CMMH), feita pela Fradesign. São telas verticais em azul e verde, com um dado por tela, para passar com toque, deslize ou setas. Mostra Instagram, posts campeões, 25 anos da clínica, buscas, ligações e avaliações no Google.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#357fc0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#357fc0;--ciano:#1a92c6;--verde:#76b043;--lima:#cfe6b0;--gelo:#eaf5fc;--noite:#123a63;--tinta:#123a63;
+  --u:min(1vw,.5625dvh);--lado:calc(50vw - 50*var(--u))}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{font:500 16px/1.35 Montserrat,"Avenir Next",sans-serif;color:var(--tinta);background:var(--azul);overflow:hidden}
+h1,h2,p,ol,ul{margin:0;padding:0;font-weight:inherit;list-style:none}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+#fita{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+#fita::-webkit-scrollbar{display:none}
+section{flex:none;width:100vw;height:100dvh;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;background:var(--f);color:var(--t);overflow:hidden;cursor:pointer}
+.palco{position:relative;width:100%;height:100%;overflow:hidden;background:var(--g);isolation:isolate;display:flex;justify-content:center}
+.col{position:relative;width:calc(100*var(--u));height:100%;padding:calc(17*var(--u)) calc(8*var(--u)) calc(9*var(--u));display:flex;flex-direction:column}
+@media(min-aspect-ratio:3/4){:root{--u:.52dvh;--lado:0px}.palco{width:calc(100*var(--u));height:calc(178*var(--u));border-radius:calc(6*var(--u))}#barra{top:calc(50dvh - 83*var(--u))!important}}
+.azul{--g:var(--azul);--f:#2f73af;--t:#fff;--d:#fff}
+.noite{--g:var(--noite);--f:#0e3055;--t:#fff;--d:#8fd0f3}
+.branco{--g:#fff;--f:#eaf5fc;--t:var(--tinta);--d:var(--azul)}
+.gelo{--g:var(--gelo);--f:#dcedf8;--t:var(--tinta);--d:var(--azul)}
+.verde{--g:#bfe09a;--f:#b2d68b;--t:var(--tinta);--d:var(--tinta)}
+.ceu{--g:#9ed8f5;--f:#8ecdec;--t:var(--tinta);--d:var(--tinta)}
+
+.l{font-size:calc(6*var(--u));line-height:1.25;text-wrap:balance}
+.l b,.p b{font-weight:700}
+.p{font-size:calc(5*var(--u));line-height:1.35;text-wrap:pretty}
+.m{font-size:max(13px,calc(3.7*var(--u)));line-height:1.35}
+.n{font-weight:800;color:var(--d);letter-spacing:-.035em;line-height:.92;white-space:nowrap;font-size:calc(var(--z,30)*var(--u));margin:calc(2*var(--u)) 0 calc(2.5*var(--u)) calc(-.6*var(--u))}
+.n small{font-size:.42em;letter-spacing:-.02em;margin-left:.15em}
+.arte{position:relative;flex:1;min-height:0}
+.fim{margin-top:auto}
+
+/* entrada */
+@keyframes sobe{from{opacity:0;transform:translateY(calc(6*var(--u)))}}
+@keyframes brota{from{scale:0}}
+@keyframes cresce{from{transform:scaleX(0)}}
+@keyframes ergue{from{transform:scaleY(0)}}
+@keyframes surge{from{opacity:0}}
+@keyframes pisca{0%,92%,100%{scale:1 1}96%{scale:1 .06}}
+@keyframes balanca{50%{rotate:4deg}}
+.anim section:not(.on) .r{opacity:0}
+.anim .on .r{animation:sobe .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.14s)}
+.anim .on .b{animation:brota .7s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(var(--i,0)*.1s)}
+
+/* barra e botões */
+#barra{position:fixed;z-index:5;top:max(calc(5*var(--u)),env(safe-area-inset-top,0px));left:50%;translate:-50% 0;width:calc(86*var(--u));display:flex;gap:calc(.8*var(--u));color:var(--bt,#fff)}
+#barra i{flex:1;height:calc(.9*var(--u));min-height:3px;border-radius:9px;background:currentColor;opacity:.3;transition:opacity .3s}
+#barra i.v{opacity:1}
+nav button{position:fixed;z-index:5;top:50%;translate:0 -50%;width:52px;height:52px;border:0;border-radius:50%;background:#fff;color:var(--tinta);cursor:pointer;display:none;place-items:center}
+nav button svg{width:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+nav button[disabled]{opacity:.35;cursor:default}
+#ant{left:calc(50% - 50*var(--u) - 76px)}#pro{right:calc(50% - 50*var(--u) - 76px)}
+@media(min-aspect-ratio:3/4) and (min-width:600px){nav button{display:grid}}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+
+.tar{display:inline-block;background:var(--ciano);color:#fff;font-weight:700;padding:.12em .45em;margin-left:-.1em}
+.bola{position:absolute;border-radius:50%;background:var(--c)}
+.nota{font-size:max(12px,calc(3*var(--u)));margin-top:calc(3*var(--u))}
+/* capa */
+#s1 h1{font-size:calc(13.6*var(--u));font-weight:800;line-height:1;letter-spacing:-.045em;margin-top:calc(6*var(--u));color:var(--azul)}
+#s1 .logo{width:calc(50*var(--u));margin-left:calc(-1.5*var(--u))}
+.cam{position:absolute;left:50%;bottom:0;translate:-50% 0;width:max(100vw,calc(100*var(--u)));height:min(calc(98*var(--u)),calc(100% - 95*var(--u)));border-radius:50% 50% 0 0/calc(20*var(--u)) calc(20*var(--u)) 0 0;overflow:hidden;transform-origin:50% 100%;background:var(--azul);padding-top:calc(2.5*var(--u))}
+.cam img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;border-radius:inherit}
+@media(min-aspect-ratio:3/4){.cam{width:calc(100*var(--u))}}
+/* bolhas */
+.bolhas i{position:absolute;border-radius:50%;left:calc(var(--x)*1%);bottom:calc(var(--y)*1%);width:calc(var(--s)*var(--u));height:calc(var(--s)*var(--u));background:var(--c)}
+@keyframes flutua{50%{transform:translateY(calc(-3*var(--u)))}}
+.anim .on .bolhas i{animation:brota .7s calc(var(--i)*.06s) cubic-bezier(.2,1.3,.4,1) both,flutua calc(3s + var(--i)*.13s) 1s ease-in-out infinite}
+.top{display:grid;gap:calc(3*var(--u));margin-top:calc(5*var(--u))}
+.top a{display:grid;grid-template-columns:calc(20*var(--u)) 1fr;gap:calc(4*var(--u));align-items:center}
+.top img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 30%;border-radius:calc(2.5*var(--u))}
+.top b{display:block;font-size:calc(4.5*var(--u));line-height:1.15;font-weight:700}
+.top .v{display:flex;align-items:center;gap:calc(2*var(--u));margin-top:calc(1.4*var(--u));font-weight:800;font-size:calc(4.4*var(--u));color:var(--d);white-space:nowrap}
+.top .v i{height:calc(3*var(--u));width:calc(var(--w)*.38%);background:var(--verde);border-radius:99px;transform-origin:left}
+.anim .on .top .v i{animation:cresce .9s calc(.3s + var(--i)*.14s) cubic-bezier(.2,.9,.2,1) both}
+.col:has(.top){padding-bottom:calc(6*var(--u))}
+@media(max-height:620px){.top{gap:calc(2.2*var(--u));margin-top:calc(3.5*var(--u))}}
+@media(max-aspect-ratio:1/2){.top{gap:calc(5.5*var(--u))}.top a{grid-template-columns:calc(23*var(--u)) 1fr}}
+/* molduras de Instagram */
+.ig{margin:calc(4.5*var(--u)) 0}
+.ig svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.reel,.post{position:absolute;inset:0;margin:auto;overflow:hidden;box-shadow:0 calc(2*var(--u)) calc(7*var(--u)) #0b254540}
+.reel{height:min(100%,calc(116*var(--u)));aspect-ratio:.64;border-radius:calc(4*var(--u));color:#fff;background:#000}
+.reel .mid{width:100%;height:100%;object-fit:cover}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(#0005,transparent 18%,transparent 62%,#000a)}
+.reel>span,.reel>svg{position:absolute;z-index:1}
+.rt{left:7%;top:4%;font-weight:700;font-size:calc(4*var(--u))}
+.reel .play{left:50%;top:50%;width:24%;translate:-50% -50%;stroke:none}.play circle{fill:#0007}.play path{fill:#fff}
+.lat{right:4%;bottom:5%;display:grid;justify-items:center;font-size:calc(2.7*var(--u));line-height:1}
+.lat svg{width:calc(6*var(--u));margin-top:calc(2.2*var(--u))}.lat b{margin-top:calc(.8*var(--u))}
+.per{display:flex;align-items:center;gap:calc(1.6*var(--u));font-weight:700;font-size:calc(2.9*var(--u));line-height:1}
+.per img{width:calc(6.5*var(--u));height:calc(6.5*var(--u));border-radius:50%;background:#fff}
+.reel .per{left:5%;bottom:4.500%;font-size:calc(2.5*var(--u))}.reel .per img{width:calc(5.5*var(--u));height:calc(5.5*var(--u))}
+.tit{left:0;right:0;bottom:19%;display:grid;justify-items:center;font-size:calc(6.5*var(--u));line-height:1.1}
+.tit b{font-weight:800}.tit i{background:var(--ciano);font-size:.62em;padding:.15em .5em;font-weight:500}
+.post{display:grid;grid-template-rows:auto 1fr auto;width:min(100%,calc(84*var(--u)));height:min(100%,calc(108*var(--u)));background:#fff;color:#111;border-radius:calc(3.5*var(--u))}
+.post .per{padding:calc(2.5*var(--u)) calc(3*var(--u));font-size:calc(3.6*var(--u))}
+.post .mid{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.ac{display:flex;align-items:center;gap:calc(1.5*var(--u));padding:calc(2.8*var(--u)) calc(3*var(--u));font-size:calc(3.9*var(--u));line-height:1}
+.ac svg{width:calc(6.5*var(--u))}.ac b{margin-right:calc(2*var(--u))}.ig .cheio{fill:#ed4956;stroke:#ed4956}
+.barras{position:absolute;inset:0;display:flex;align-items:flex-end;gap:calc(3*var(--u))}
+.barras p{flex:1;position:relative;height:calc(var(--v)/98*100%);background:var(--c);color:#fff;border-radius:calc(5*var(--u)) calc(5*var(--u)) 0 0;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(3*var(--u));font-size:calc(4*var(--u));line-height:1.1;font-weight:600;transform-origin:bottom}
+.barras b{display:block;font-weight:800;font-size:calc(11*var(--u));letter-spacing:-.04em;line-height:1}
+.barras .fora span{position:absolute;left:calc(1*var(--u));bottom:calc(100% + 2*var(--u));color:var(--tinta)}
+.anim .on .barras p{animation:ergue .8s calc(.4s + var(--i)*.15s) cubic-bezier(.2,.9,.2,1) both}
+.pesq{display:flex;flex-direction:column;justify-content:center;gap:calc(6*var(--u))}
+.busca{background:#fff;color:var(--tinta);border-radius:99px;padding:calc(5*var(--u)) calc(6*var(--u));display:flex;align-items:center;gap:calc(3*var(--u));font-size:calc(4.3*var(--u));font-weight:600;line-height:1.2}
+.busca svg{flex:none;width:calc(8*var(--u));fill:none;stroke:var(--ciano);stroke-width:3;stroke-linecap:round}
+@keyframes letra{from{opacity:0}1%,99%{opacity:1;box-shadow:.1em 0 var(--ciano)}to{opacity:1;box-shadow:none}}
+@keyframes cursor{0%,49%{opacity:1}50%,100%{opacity:0}}
+.anim .on .busca span i{animation:letra .075s calc(.9s + var(--i)*.075s) linear both}
+.busca i{font-style:normal}
+.busca u{display:inline-block;width:.1em;height:1.1em;margin-left:.08em;vertical-align:-.2em;background:var(--ciano)}
+.anim .on .busca u{animation:cursor 1s 3.8s linear infinite backwards}
+.anim .busca u{opacity:0}
+.cel{display:flex;align-items:center;padding-left:calc(9*var(--u));gap:calc(3.5*var(--u));font-size:calc(5.4*var(--u));line-height:1.2}
+.cel svg{flex:none;fill:none;stroke:var(--d);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.cel .curva{width:calc(13*var(--u));margin-top:calc(-7*var(--u))}.cel .ap{width:calc(13*var(--u))}
+.cel b{display:block;font-weight:800;font-size:calc(9*var(--u));letter-spacing:-.04em;line-height:1;color:var(--d)}
+.novas{display:grid;justify-items:end;align-items:end}
+.novas>div{height:min(100%,calc(66*var(--u)));aspect-ratio:1;border-radius:50%;background:#bfe09a;container-type:size}
+.novas p{height:100cqh;display:grid;align-content:center;justify-items:center;text-align:center;font-size:9.500cqw;line-height:1.15;font-weight:600}
+.novas b{font-weight:800;font-size:42cqw;letter-spacing:-.045em;line-height:.95}
+@keyframes onda{0%{scale:.6;opacity:1}100%{scale:1.15;opacity:0}}
+.fone{position:absolute;inset:0;margin:auto;width:calc(76*var(--u));height:min(100%,calc(76*var(--u)));overflow:visible}
+.fone .o{transform-origin:100px 100px}
+.anim .on .fone .o{animation:onda 2.4s calc(var(--i)*.8s) linear infinite}
+.est{display:flex;gap:calc(2*var(--u));margin:calc(3*var(--u)) 0 calc(6*var(--u))}.est svg{width:calc(14*var(--u));fill:#f5b921}
+#fimt h2{font-size:calc(17.5*var(--u));font-weight:800;line-height:1;letter-spacing:-.045em}
+.fecho{position:absolute;z-index:-1;left:calc(-34*var(--u));bottom:calc(-52*var(--u));width:calc(138*var(--u));height:calc(138*var(--u));border-radius:50%;background:#fff}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@page{size:1080px 1920px;margin:0}
+@media print{
+  :root{--u:10.8px;--lado:0px}html,body{height:auto;overflow:visible}*{animation:none!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #fita{display:block;height:auto;overflow:visible}
+  
+  .reel,.post{box-shadow:none}.cam{width:1080px}
+  section{width:1080px;height:1920px;break-after:page;break-inside:avoid;display:block}section:last-child{break-after:auto}
+  .palco{width:1080px;height:1920px;border-radius:0;contain:strict}.anim section:not(.on) .r{opacity:1}
+  #barra,nav,.tela{display:none!important}
+}
+</style>
+</head>
+<body>
+<div id="barra" aria-hidden="true"></div>
+<nav aria-label="Telas">
+<button id="ant" aria-label="Tela anterior"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+<button id="pro" aria-label="Próxima tela"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+</nav>
+
+<main id="fita" tabindex="0" aria-label="Retrospectiva 2026">
+
+<section id="s1" class="branco"><div class="palco"><div class="col">
+<img class="r logo" src="img/logo.png" alt="Centro Mineiro de Medicina Hiperbárica">
+<h1 class="r" style="--i:1">2026, o ano dos 25&nbsp;anos.</h1>
+<p class="l r" style="--i:2;margin-top:calc(3*var(--u))">Retrospectiva das redes</p>
+<div class="cam b" style="--i:3"><img src="img/camara.jpg" alt="Câmara hiperbárica multiplace do CMMH"></div>
+</div></div></section>
+
+<section class="gelo"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">O CMMH foi visto mais de</p><p class="n r" style="--z:36;--i:1"><span data-n="183">183</span><small>mil</small></p><p class="l r" style="--i:2;font-weight:800;font-size:calc(9.5*var(--u));line-height:1.05;letter-spacing:-.04em;color:var(--d)">vezes no Instagram</p><div class="arte bolhas" aria-hidden="true"><i style="--x:4;--y:6.4;--s:27.200000000000003;--c:#357fc0;--i:0"></i><i style="--x:50;--y:1.6;--s:35.2;--c:#76b043;--i:1"></i><i style="--x:34;--y:35.2;--s:22.400000000000002;--c:#1a92c6;--i:2"></i><i style="--x:74;--y:41.6;--s:16.0;--c:#357fc0;--i:3"></i><i style="--x:8;--y:46.400000000000006;--s:13.600000000000001;--c:#76b043;--i:4"></i><i style="--x:60;--y:60.800000000000004;--s:10.4;--c:#1a92c6;--i:5"></i><i style="--x:30;--y:67.2;--s:7.2;--c:#357fc0;--i:6"></i><i style="--x:88;--y:68.8;--s:6.4;--c:#76b043;--i:7"></i><i style="--x:1;--y:70.4;--s:5.6000000000000005;--c:#1a92c6;--i:8"></i><i style="--x:46;--y:76.0;--s:4.800000000000001;--c:#76b043;--i:9"></i></div><p class="p r" style="--i:4;margin-top:calc(5*var(--u))">Só em março foram <b>81 mil</b>, mês do investimento em <b>tráfego pago</b>. Nos outros, a média foi de <b>10 mil</b>.</p><p class="nota r" style="--i:5">Posts, reels e stories, de janeiro a novembro de 2026.</p>
+</div></div></section>
+
+<section class="verde"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">Em 2026, foram</p><p class="n r" style="--z:38;--i:1"><span data-n="148">148</span></p><p class="l r" style="--i:2;font-weight:800;font-size:calc(9.5*var(--u));line-height:1.05;letter-spacing:-.04em;color:var(--d)">publicações</p><div class="arte r" style="--i:3;margin-top:calc(4*var(--u))"><div class="barras">
+<p style="--v:98;--c:var(--noite);--i:0"><b>98</b>imagens</p>
+<p style="--v:32;--c:var(--azul);--i:1"><b>32</b>carrosséis</p>
+<p class="fora" style="--v:18;--c:#fff;--i:2"><span><b>18</b>reels</span></p>
+</div></div>
+</div></div></section>
+
+<section class="noite"><div class="palco"><div class="col">
+<h2 class="r" style="font-size:calc(10.5*var(--u));font-weight:800;line-height:1.02;letter-spacing:-.045em">Os 5 mais vistos do ano</h2><ol class="top"><li class="r" style="--i:1"><a href="https://www.instagram.com/reel/DW1Tt8WAD1Z/" target="_blank" rel="noopener"><img src="img/janete.jpg" alt=""><div><b>O depoimento da Janete</b><span class="m">7 de abril</span><div class="v" style="--i:0;--w:100.0"><i></i>7,6 mil</div></div></a></li><li class="r" style="--i:2"><a href="https://www.instagram.com/reel/DYlItkAh23s/" target="_blank" rel="noopener"><img src="img/virginia.jpg" alt=""><div><b>A câmara, por Virgínia Nalon</b><span class="m">20 de maio</span><div class="v" style="--i:1;--w:36.5"><i></i>2,8 mil</div></div></a></li><li class="r" style="--i:3"><a href="https://www.instagram.com/p/Db_U-szRQmF/" target="_blank" rel="noopener"><img src="img/sutura.jpg" alt=""><div><b>Deiscência de sutura</b><span class="m">19 de agosto</span><div class="v" style="--i:2;--w:19.2"><i></i>1,5 mil</div></div></a></li><li class="r" style="--i:4"><a href="https://www.instagram.com/p/Dc4AXZ2Rmj4/" target="_blank" rel="noopener"><img src="img/multiplace.jpg" alt=""><div><b>Por dentro da câmara multiplace</b><span class="m">4 de setembro</span><div class="v" style="--i:3;--w:18.7"><i></i>1,4 mil</div></div></a></li><li class="r" style="--i:5"><a href="https://www.instagram.com/p/DWozz6rkZAy/" target="_blank" rel="noopener"><img src="img/pascoa.jpg" alt=""><div><b>A Páscoa da equipe</b><span class="m">2 de abril</span><div class="v" style="--i:4;--w:17.1"><i></i>1,3 mil</div></div></a></li></ol><p class="m r fim" style="--i:7">Toque em um post para abrir no Instagram.</p>
+</div></div></section>
+
+<section class="ceu"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">O vídeo do ano teve</p><p class="n r" style="--z:30;--i:1"><span data-n="7.6">7,6</span><small>mil</small></p><p class="l r" style="--i:2;font-weight:800;font-size:calc(9.5*var(--u));line-height:1.05;letter-spacing:-.04em;color:var(--d)">visualizações</p><div class="arte ig"><a class="reel r" style="--i:2" href="https://www.instagram.com/reel/DW1Tt8WAD1Z/" target="_blank" rel="noopener" aria-label="Abrir o vídeo no Instagram"><img class="mid" src="img/janete.jpg" alt="Janete e profissional do CMMH"><span class="rt">Reels</span><svg class="play" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="29"/><path d="M24 18v24l19-12Z"/></svg><span class="lat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 2.500 12.300 2.500 8.800A5 5 0 0 1 12 6.700a5 5 0 0 1 9.500 2.100c0 3.500-2.500 6.700-9.500 11.700Z"/></svg><b>56</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.700 17.200A9.700 9.700 0 1 0 17 20.800l4.200 1Z"/></svg><b>12</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 9.200 10.100M11.700 20.300 22 3H2l7.200 7.100Z"/></svg><b>6</b></span><span class="per"><img src="img/avatar.jpg" alt="">medicinahiperbaricabh</span></a></div><p class="p r" style="--i:5"><b>O depoimento da Janete</b> teve quase o triplo do segundo colocado.</p>
+</div></div></section>
+
+<section class="gelo"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">O vídeo que mais trouxe seguidores foi o dos</p><p class="r" style="--i:1;font-size:calc(19*var(--u));font-weight:800;letter-spacing:-.045em;line-height:1.05;color:var(--d);margin-top:calc(1.5*var(--u))">25 anos</p><div class="arte ig"><a class="reel r" style="--i:2" href="https://www.instagram.com/reel/DXWkr2khKY8/" target="_blank" rel="noopener" aria-label="Abrir o vídeo no Instagram"><img class="mid" src="img/dra.jpg" alt="Dra. Maria do Carmo no vídeo de 25 anos do CMMH"><span class="rt">Reels</span><span class="tit"><b>25 ANOS</b><i>mudando vidas</i></span><svg class="play" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="29"/><path d="M24 18v24l19-12Z"/></svg><span class="lat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 2.500 12.300 2.500 8.800A5 5 0 0 1 12 6.700a5 5 0 0 1 9.500 2.100c0 3.500-2.500 6.700-9.500 11.700Z"/></svg><b>66</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.700 17.200A9.700 9.700 0 1 0 17 20.800l4.200 1Z"/></svg><b>24</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 9.200 10.100M11.700 20.300 22 3H2l7.200 7.100Z"/></svg><b>10</b></span><span class="per"><img src="img/avatar.jpg" alt="">medicinahiperbaricabh</span></a></div><p class="p r" style="--i:5">Tudo começou em <b>uma sala de 80 m²</b>, com uma única câmara.</p>
+</div></div></section>
+
+<section class="verde"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">O post mais comentado foi sobre</p><p class="r" style="--i:1;font-size:calc(17*var(--u));font-weight:800;letter-spacing:-.045em;line-height:1.05;color:var(--d);margin-top:calc(1.5*var(--u))">a equipe</p><div class="arte ig"><a class="reel r" style="--i:2" href="https://www.instagram.com/reel/DVg1zPgkWYP/" target="_blank" rel="noopener" aria-label="Abrir o vídeo no Instagram"><img class="mid" src="img/equipe.jpg" alt="Equipe do CMMH no reel de março"><span class="rt">Reels</span><svg class="play" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="29"/><path d="M24 18v24l19-12Z"/></svg><span class="lat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 2.500 12.300 2.500 8.800A5 5 0 0 1 12 6.700a5 5 0 0 1 9.500 2.100c0 3.500-2.500 6.700-9.500 11.700Z"/></svg><b>67</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.700 17.200A9.700 9.700 0 1 0 17 20.800l4.200 1Z"/></svg><b>39</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 9.200 10.100M11.700 20.300 22 3H2l7.200 7.100Z"/></svg><b>2</b></span><span class="per"><img src="img/avatar.jpg" alt="">medicinahiperbaricabh</span></a></div><p class="p r" style="--i:5"><b>39 comentários</b> para quem cuida todos os dias.</p>
+</div></div></section>
+
+<section class="azul"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">E o mais curtido foi</p><p class="r" style="--i:1;font-size:calc(13.5*var(--u));font-weight:800;letter-spacing:-.045em;line-height:1.05;color:var(--d);margin-top:calc(1.5*var(--u))">a Páscoa de vocês</p><div class="arte ig"><a class="post r" style="--i:2" href="https://www.instagram.com/p/DWozz6rkZAy/" target="_blank" rel="noopener" aria-label="Abrir o post no Instagram"><span class="per"><img src="img/avatar.jpg" alt="">medicinahiperbaricabh</span><img class="mid" src="img/pascoa.jpg" alt="Equipe do CMMH com os chocolates de Páscoa"><span class="ac"><svg class="cheio" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 2.500 12.300 2.500 8.800A5 5 0 0 1 12 6.700a5 5 0 0 1 9.500 2.100c0 3.500-2.500 6.700-9.500 11.700Z"/></svg><b>68</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.700 17.200A9.700 9.700 0 1 0 17 20.800l4.200 1Z"/></svg><b>14</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 3 9.200 10.100M11.700 20.300 22 3H2l7.200 7.100Z"/></svg><b>4</b></span></a></div><p class="p r" style="--i:5"><b>68 curtidas</b> para a equipe e seus chocolates.</p>
+</div></div></section>
+
+<section class="noite"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">No Google, o perfil do CMMH foi visto mais de</p><p class="n r" style="--z:40;--i:1"><span data-n="42">42</span><small>mil</small></p><p class="l r" style="--i:2;font-weight:800;font-size:calc(9.5*var(--u));line-height:1.05;letter-spacing:-.04em;color:var(--d)">vezes</p><div class="arte pesq"><div class="busca r" style="--i:3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m16 16 6 6"/></svg><span role="img" aria-label="Centro Mineiro de Medicina Hiperbárica"><i style="--i:0">C</i><i style="--i:1">e</i><i style="--i:2">n</i><i style="--i:3">t</i><i style="--i:4">r</i><i style="--i:5">o</i> <i style="--i:7">M</i><i style="--i:8">i</i><i style="--i:9">n</i><i style="--i:10">e</i><i style="--i:11">i</i><i style="--i:12">r</i><i style="--i:13">o</i> <i style="--i:15">d</i><i style="--i:16">e</i> <i style="--i:18">M</i><i style="--i:19">e</i><i style="--i:20">d</i><i style="--i:21">i</i><i style="--i:22">c</i><i style="--i:23">i</i><i style="--i:24">n</i><i style="--i:25">a</i> <i style="--i:27">H</i><i style="--i:28">i</i><i style="--i:29">p</i><i style="--i:30">e</i><i style="--i:31">r</i><i style="--i:32">b</i><i style="--i:33">á</i><i style="--i:34">r</i><i style="--i:35">i</i><i style="--i:36">c</i><i style="--i:37">a</i><u></u></span></div><div class="cel r" style="--i:28"><svg class="curva" viewBox="0 0 40 50" aria-hidden="true"><path d="M8 3C4 26 12 38 34 38M26 30l9 8-9 8"/></svg><svg class="ap" viewBox="0 0 34 56" aria-hidden="true"><rect x="2" y="2" width="30" height="52" rx="6"/><path d="M13 8h8M14 48h6"/></svg><p><b>+ de 80%</b>pelo celular</p></div></div><p class="nota r" style="--i:5">De janeiro a novembro de 2026.</p>
+</div></div></section>
+
+<section class="azul"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">E do Google saíram</p><p class="n r" style="--z:30;--i:1"><span data-n="2160">2.160</span></p><p class="l r" style="--i:2;font-weight:800;font-size:calc(9.5*var(--u));line-height:1.05;letter-spacing:-.04em;color:var(--d)">ligações para a clínica</p><div class="arte"><svg class="fone" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#8fd0f3" stroke-width="3"><circle class="o" style="--i:0" cx="100" cy="100" r="92"/><circle class="o" style="--i:1" cx="100" cy="100" r="76"/></g><circle cx="100" cy="100" r="56" fill="#fff"/><path transform="translate(64 64) scale(3)" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.300 0 .700-.2 1Z" fill="#76b043"/></svg></div><p class="p r" style="--i:4">São <b>mais de 6 por dia</b>, só pelo Google.</p><p class="nota r" style="--i:5">De janeiro a novembro de 2026.</p>
+</div></div></section>
+
+<section class="gelo"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">A nota do CMMH no Google é</p><p class="n r" style="--z:43;--i:1"><span data-n="4.9">4,9</span></p><div class="est" aria-hidden="true"><span class="b" style="--i:3"><svg viewBox="0 0 24 24"><path d="m12 1.500 3.200 6.900 7.500.900-5.600 5.100 1.500 7.500L12 18.100l-6.600 3.800 1.500-7.500L1.300 9.300l7.500-.900Z"/></svg></span><span class="b" style="--i:4"><svg viewBox="0 0 24 24"><path d="m12 1.500 3.200 6.900 7.500.900-5.600 5.100 1.500 7.500L12 18.100l-6.600 3.800 1.500-7.500L1.300 9.300l7.500-.900Z"/></svg></span><span class="b" style="--i:5"><svg viewBox="0 0 24 24"><path d="m12 1.500 3.200 6.900 7.500.900-5.600 5.100 1.500 7.500L12 18.100l-6.600 3.800 1.500-7.500L1.300 9.300l7.500-.900Z"/></svg></span><span class="b" style="--i:6"><svg viewBox="0 0 24 24"><path d="m12 1.500 3.200 6.900 7.500.900-5.600 5.100 1.500 7.500L12 18.100l-6.600 3.800 1.500-7.500L1.300 9.300l7.500-.900Z"/></svg></span><span class="b" style="--i:7"><svg viewBox="0 0 24 24"><path d="m12 1.500 3.200 6.900 7.500.900-5.600 5.100 1.500 7.500L12 18.100l-6.600 3.800 1.500-7.500L1.300 9.300l7.500-.900Z"/></svg></span></div><p class="l r" style="--i:4;">São <b>683 avaliações</b>.</p><div class="arte novas"><div class="b" style="--i:9"><p><b data-n="83">83</b>chegaram<br>em 2026</p></div></div><p class="nota r" style="--i:6">Dados até 23 de dezembro de 2026.</p>
+</div></div></section>
+
+<section class="azul"><div class="palco"><div class="col">
+<p class="l r" style="--i:0;">Hoje o CMMH tem</p><p class="n r" style="--z:30;--i:1"><span data-n="3135">3.135</span></p><p class="l r" style="--i:2;font-weight:800;font-size:calc(9.5*var(--u));line-height:1.05;letter-spacing:-.04em;color:var(--d)">seguidores</p><div class="arte" style="margin:calc(6*var(--u)) 0"><svg class="r" id="gente" style="--i:2;position:absolute;inset:0;width:100%;height:100%" viewBox="0 0 550 570" aria-hidden="true"></svg></div><p class="p r" style="--i:4">São <b>368 a mais</b> do que no começo do ano. Em maio, o perfil passou dos 3 mil.</p>
+</div></div></section>
+
+<section id="fimt" class="noite"><div class="palco"><div class="col">
+<h2 class="r">Que venha 2027!</h2>
+<div class="fecho b" style="--i:3"></div>
+<div class="fim r" style="--i:6;color:var(--tinta)"><p class="l" style="font-weight:800;font-size:calc(7*var(--u));letter-spacing:-.03em">Obrigada por 2026.</p><p class="l" style="margin-top:calc(1.5*var(--u))">Com carinho,</p>
+<img src="img/fradesign.png" alt="Fradesign" style="width:calc(60*var(--u));margin:calc(3*var(--u)) 0 0 calc(-2.5*var(--u))"></div>
+</div></div></section>
+</main>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+/* uma bolinha por seguidor; as verdes são os 368 que chegaram em 2026 */
+const bola = (de, ate) => { let d = ''; for (let i = de; i < ate; i++) d += `M${i % 55 * 10 + 1.400} ${(i / 55 | 0) * 10 + 5}a3.600 3.600 0 1 0 7.200 0a3.600 3.600 0 1 0-7.200 0`; return d; };
+$('#gente').innerHTML = `<path fill="#fff" d="${bola(0, 2767)}"/><path fill="#b9e07f" d="${bola(2767, 3135)}"/>`;
+
+const fita = $('#fita'), telas = $$('section');
+$('#barra').innerHTML = telas.map(() => '<i></i>').join('');
+const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+if (!calmo) document.documentElement.classList.add('anim');
+let atual = 0;
+const alvo = +(location.hash.match(/^#tela-(\d+)$/) || [])[1];
+if (alvo) requestAnimationFrame(() => fita.scrollTo({left: (alvo - 1) * fita.clientWidth, behavior: 'instant'}));
+const vai = n => { n = Math.max(0, Math.min(telas.length - 1, n)); fita.scrollTo({left: n * fita.clientWidth, behavior: calmo ? 'auto' : 'smooth'}); };
+
+const conta = el => {
+  const f = +el.dataset.n, d = el.dataset.n.includes('.') ? 1 : 0, t0 = performance.now();
+  const txt = v => v.toLocaleString('pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always'});
+  const passo = t => { const p = Math.min(1, (t - t0) / 1300); el.textContent = txt(f * (1 - (1 - p) ** 4)); if (p < 1) requestAnimationFrame(passo); };
+  requestAnimationFrame(passo);
+};
+const olha = new IntersectionObserver(es => { for (const x of es) if (x.isIntersecting) {
+  const s = x.target; atual = telas.indexOf(s);
+  $$('#barra i').forEach((b, i) => b.classList.toggle('v', i <= atual));
+  $('#barra').style.setProperty('--bt', s.matches('.azul,.noite') ? '#fff' : '#123a63');
+  $('#ant').disabled = !atual; $('#pro').disabled = atual === telas.length - 1;
+  if (!s.classList.contains('on')) { s.classList.add('on'); if (!calmo) $$('[data-n]', s).forEach(conta); }
+} }, {root: fita, threshold: .6});
+telas.forEach(s => olha.observe(s));
+
+$('#ant').onclick = () => vai(atual - 1);
+$('#pro').onclick = () => vai(atual + 1);
+fita.onclick = ev => { if (ev.target.closest('a,button')) return; vai(atual + (ev.clientX < innerWidth * .3 ? -1 : 1)); };
+addEventListener('keydown', ev => {
+  const k = {ArrowRight: 1, ' ': 1, PageDown: 1, ArrowLeft: -1, PageUp: -1}[ev.key];
+  if (!k || (ev.key === ' ' && ev.target.closest('a,button'))) return;
+  ev.preventDefault(); vai(atual + k);
+});
+addEventListener('resize', () => fita.scrollTo({left: atual * fita.clientWidth, behavior: 'instant'}));
+}
+</script>
+</body>
+</html>
