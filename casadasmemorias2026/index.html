@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Retrospectiva da Casa das Memórias</title>
+<meta name="claude:search" content="Retrospectiva do Instagram da Casa das Memórias de Brumadinho, feita pela Fradesign. Telas verticais com um dado por tela sobre os primeiros dois meses de parceria: seguidores, pessoas alcançadas, visualizações e os vídeos com histórias de moradores.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4ecde">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Bodoni+Moda:ital,opsz,wght@1,6..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--laranja:#e08a35;--tinta:#1c1713;--creme:#f4ecde;--azul:#1f5b9c;
+  --u:min(1vw,.5625dvh);--lado:calc(50vw - 50*var(--u))}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{font:500 16px/1.35 Archivo,Helvetica,Arial,sans-serif;color:var(--tinta);background:var(--creme);overflow:hidden}
+h1,h2,p,ol,ul{margin:0;padding:0;font-weight:inherit;list-style:none}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+#fita{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+#fita::-webkit-scrollbar{display:none}
+section{flex:none;width:100vw;height:100dvh;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;background:var(--f);color:var(--t);overflow:hidden;cursor:pointer}
+.palco{position:relative;width:100%;height:100%;overflow:hidden;background:var(--g);isolation:isolate;display:flex;justify-content:center}
+.col{position:relative;width:calc(100*var(--u));height:100%;padding:calc(17*var(--u)) calc(8*var(--u)) calc(9*var(--u));display:flex;flex-direction:column}
+@media(min-aspect-ratio:3/4){:root{--u:.52dvh;--lado:0px}.palco{width:calc(100*var(--u));height:calc(178*var(--u));border-radius:calc(6*var(--u))}#barra{top:calc(50dvh - 83*var(--u))!important}}
+.creme{--g:var(--creme);--f:#eadfcb;--t:var(--tinta);--d:#bd5f13}
+.laranja{--g:var(--laranja);--f:#d17c29;--t:var(--tinta);--d:var(--tinta)}
+.preto{--g:var(--tinta);--f:#120e0b;--t:var(--creme);--d:#f09a45}
+.azul{--g:var(--azul);--f:#1a4f89;--t:#fff;--d:#ffd9ae}
+
+.l{font-size:calc(6*var(--u));line-height:1.25;text-wrap:balance}
+.l b,.p b{font-weight:700}
+.p{font-size:calc(5*var(--u));line-height:1.35;text-wrap:pretty}
+.m{font-size:max(13px,calc(3.7*var(--u)));line-height:1.35}
+.n{font-family:"Bodoni Moda",Didot,serif;font-style:italic;font-weight:800;color:var(--d);letter-spacing:-.035em;line-height:.92;white-space:nowrap;font-size:calc(var(--z,30)*var(--u));margin:calc(2*var(--u)) 0 calc(2.5*var(--u)) calc(-.6*var(--u))}
+.n small{font-size:.42em;letter-spacing:-.02em;margin-left:.15em}
+.arte{position:relative;flex:1;min-height:0}
+.fim{margin-top:auto}
+
+/* entrada */
+@keyframes sobe{from{opacity:0;transform:translateY(calc(6*var(--u)))}}
+@keyframes brota{from{scale:0}}
+@keyframes cresce{from{transform:scaleX(0)}}
+@keyframes ergue{from{transform:scaleY(0)}}
+@keyframes surge{from{opacity:0}}
+@keyframes pisca{0%,92%,100%{scale:1 1}96%{scale:1 .06}}
+@keyframes balanca{50%{rotate:4deg}}
+.anim section:not(.on) .r{opacity:0}
+.anim .on .r{animation:sobe .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*.14s)}
+.anim .on .b{animation:brota .7s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(var(--i,0)*.1s)}
+
+/* barra e botões */
+#barra{position:fixed;z-index:5;top:max(calc(5*var(--u)),env(safe-area-inset-top,0px));left:50%;translate:-50% 0;width:calc(86*var(--u));display:flex;gap:calc(.8*var(--u));color:var(--bt,#fff)}
+#barra i{flex:1;height:calc(.9*var(--u));min-height:3px;border-radius:9px;background:currentColor;opacity:.3;transition:opacity .3s}
+#barra i.v{opacity:1}
+nav button{position:fixed;z-index:5;top:50%;translate:0 -50%;width:52px;height:52px;border:0;border-radius:50%;background:#fff;color:var(--tinta);cursor:pointer;display:none;place-items:center}
+nav button svg{width:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+nav button[disabled]{opacity:.35;cursor:default}
+#ant{left:calc(50% - 50*var(--u) - 76px)}#pro{right:calc(50% - 50*var(--u) - 76px)}
+@media(min-aspect-ratio:3/4) and (min-width:600px){nav button{display:grid}}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+
+.tar{display:inline-block;background:var(--ciano);color:#fff;font-weight:700;padding:.12em .45em;margin-left:-.1em}
+.bola{position:absolute;border-radius:50%;background:var(--c)}
+.nota{font-size:max(12px,calc(3*var(--u)));margin-top:calc(3*var(--u))}
+/* molduras de Instagram */
+.ig{margin:calc(4.5*var(--u)) 0}
+.ig svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.reel,.post{position:absolute;inset:0;margin:auto;overflow:hidden;box-shadow:0 calc(2*var(--u)) calc(7*var(--u)) #0b254540}
+.reel{height:min(100%,calc(116*var(--u)));aspect-ratio:.64;border-radius:calc(3*var(--u));color:#fff;background:#000}
+.reel .mid{width:100%;height:100%;object-fit:cover}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(#0005,transparent 18%,transparent 62%,#000a)}
+.reel>span,.reel>svg{position:absolute;z-index:1}
+.rt{left:7%;top:4%;font-weight:700;font-size:calc(4*var(--u))}
+.reel .play{left:50%;top:50%;width:24%;translate:-50% -50%;stroke:none}.play circle{fill:#0007}.play path{fill:#fff}
+.lat{right:4%;bottom:5%;display:grid;justify-items:center;font-size:calc(2.7*var(--u));line-height:1}
+.lat svg{width:calc(6*var(--u));margin-top:calc(2.2*var(--u))}.lat b{margin-top:calc(.8*var(--u))}
+.per{display:flex;align-items:center;gap:calc(1.6*var(--u));font-weight:700;font-size:calc(2.9*var(--u));line-height:1}
+.per img{width:calc(6.5*var(--u));height:calc(6.5*var(--u));border-radius:50%;background:#fff}
+.reel .per{left:5%;bottom:4.500%;font-size:calc(2.5*var(--u))}.reel .per img{width:calc(5.5*var(--u));height:calc(5.5*var(--u))}
+.tit{left:0;right:0;bottom:19%;display:grid;justify-items:center;font-size:calc(6.5*var(--u));line-height:1.1}
+.tit b{font-weight:800}.tit i{background:var(--ciano);font-size:.62em;padding:.15em .5em;font-weight:500}
+.post{display:grid;grid-template-rows:auto 1fr auto;width:min(100%,calc(84*var(--u)));height:min(100%,calc(108*var(--u)));background:#fff;color:#111;border-radius:calc(3.5*var(--u))}
+.post .per{padding:calc(2.5*var(--u)) calc(3*var(--u));font-size:calc(3.6*var(--u))}
+.post .mid{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.ac{display:flex;align-items:center;gap:calc(1.5*var(--u));padding:calc(2.8*var(--u)) calc(3*var(--u));font-size:calc(3.9*var(--u));line-height:1}
+.ac svg{width:calc(6.5*var(--u))}.ac b{margin-right:calc(2*var(--u))}.ig .cheio{fill:#ed4956;stroke:#ed4956}
+.barras{position:absolute;inset:0;display:flex;align-items:flex-end;gap:calc(3*var(--u))}
+.barras p{flex:1;position:relative;height:calc(var(--v)/98*100%);background:var(--c);color:#fff;border-radius:calc(5*var(--u)) calc(5*var(--u)) 0 0;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(3*var(--u));font-size:calc(4*var(--u));line-height:1.1;font-weight:600;transform-origin:bottom}
+.barras b{display:block;font-weight:800;font-size:calc(11*var(--u));letter-spacing:-.04em;line-height:1}
+.barras .fora span{position:absolute;left:calc(1*var(--u));bottom:calc(100% + 2*var(--u));color:var(--tinta)}
+.anim .on .barras p{animation:ergue .8s calc(.4s + var(--i)*.15s) cubic-bezier(.2,.9,.2,1) both}
+.pesq{display:flex;flex-direction:column;justify-content:center;gap:calc(6*var(--u))}
+.t{font-family:"Bodoni Moda",Didot,serif;font-style:italic;font-weight:800;letter-spacing:-.02em;line-height:1.04;color:var(--d)}
+.faixas{display:grid;justify-items:start;font-weight:700;text-transform:uppercase;letter-spacing:.04em;line-height:1}
+.faixas span{padding:.24em .4em .2em;background:var(--tinta);color:var(--creme)}.faixas .o{background:var(--laranja);color:var(--tinta)}.faixas .c{background:var(--creme);color:var(--tinta)}
+.linha{fill:none;stroke-width:calc(.9*var(--u));stroke-linejoin:round;overflow:visible}
+@keyframes traca{from{stroke-dasharray:1;stroke-dashoffset:1}99%{stroke-dasharray:1;stroke-dashoffset:0}to{stroke-dasharray:none;stroke-dashoffset:0}}
+.t,.n{font-variation-settings:"opsz" 30}
+.n{line-height:.76;margin:calc(4.2*var(--u)) 0 calc(1*var(--u)) calc(-.6*var(--u))}
+.anim .on .linha path{animation:traca 2.2s .3s ease-in-out both}
+.logo{width:calc(34*var(--u));mix-blend-mode:multiply}
+.foto{background:#fffdf8;box-shadow:0 calc(.4*var(--u)) calc(1*var(--u)) #1c171326,0 calc(1.6*var(--u)) calc(5*var(--u)) #1c171326}
+.album{margin:calc(6*var(--u)) 0 calc(8*var(--u))}
+.album .foto{position:absolute;inset:0;margin:auto;width:100%;height:100%;max-height:calc(76*var(--u));object-fit:cover;padding:calc(1.8*var(--u));rotate:-1.5deg}
+.capa .t{font-size:calc(8.6*var(--u));color:var(--tinta);text-wrap:balance}
+.capa .p{font-size:calc(4.8*var(--u));margin-top:calc(2.5*var(--u))}
+.capa .nota{margin-top:calc(5*var(--u));color:var(--d)}
+.marca{position:absolute;z-index:-1;right:calc(-13*var(--u));bottom:calc(61*var(--u));width:calc(86*var(--u))}
+.casas{position:absolute;inset:0;display:flex;align-items:flex-end;gap:calc(6*var(--u))}
+.casas p{position:relative;height:calc(var(--h)*1%);width:calc(var(--w)*var(--u));background:var(--c);color:var(--tinta);clip-path:polygon(50% 0,100% var(--q),100% 100%,0 100%,0 var(--q));display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:calc(4*var(--u));font-size:calc(4*var(--u));font-weight:600;line-height:1.2;text-align:center;transform-origin:bottom}
+.casas b{font-size:calc(var(--s)*var(--u));font-weight:800;letter-spacing:-.03em;line-height:1}
+.anim .on .casas p{animation:ergue .9s calc(.5s + var(--i)*.35s) cubic-bezier(.2,.9,.2,1) both}
+.vila{position:absolute;inset:0;margin:auto;width:100%;height:100%}
+.barras{position:absolute;inset:0;display:flex;align-items:flex-end;gap:calc(3*var(--u))}
+.barras p{flex:1;position:relative;height:calc(var(--v)/45*100%);background:var(--c);color:var(--k);display:flex;flex-direction:column;justify-content:flex-end;padding:calc(3*var(--u));font-size:calc(4*var(--u));line-height:1.1;font-weight:600;transform-origin:bottom}
+.barras b{display:block;font-weight:800;font-size:calc(9*var(--u));letter-spacing:-.03em;line-height:1}.barras small{font-size:.5em}
+.anim .on .barras p{animation:ergue .8s calc(.4s + var(--i)*.15s) cubic-bezier(.2,.9,.2,1) both}
+.gente{position:absolute;inset:0;display:grid;grid-template:minmax(0,54fr) minmax(0,42fr)/repeat(6,1fr);gap:calc(3*var(--u));max-height:calc(110*var(--u));margin:auto 0}
+.gente a{grid-column:span 2;min-width:0;min-height:0;display:flex;flex-direction:column;padding:calc(1.5*var(--u)) calc(1.5*var(--u)) 0;color:var(--tinta);text-decoration:none;rotate:var(--g)}.gente a:nth-child(-n+2){grid-column:span 3}
+.gente img{flex:1;min-height:0;width:100%;object-fit:cover}
+.gente span{text-align:center;font-weight:600;font-size:calc(3.1*var(--u));line-height:1;padding:calc(1.9*var(--u)) 0 calc(2*var(--u))}
+.base{position:absolute;z-index:-1;left:-50vw;right:-50vw;bottom:0;height:calc(62*var(--u));background:var(--creme)}
+@keyframes acende{from{fill:#3a3029}}
+.anim .on .jan{animation:acende .5s calc(.8s + var(--i)*.22s) both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@page{size:1080px 1920px;margin:0}
+@media print{
+  :root{--u:10.8px;--lado:0px}html,body{height:auto;overflow:visible}*{animation:none!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #fita{display:block;height:auto;overflow:visible}
+  
+  .reel,.foto{box-shadow:none!important}
+  section{width:1080px;height:1920px;break-after:page;break-inside:avoid;display:block}section:last-child{break-after:auto}
+  .palco{width:1080px;height:1920px;border-radius:0;contain:strict}.anim section:not(.on) .r{opacity:1}
+  #barra,nav,.tela{display:none!important}
+}
+</style>
+</head>
+<body>
+<div id="barra" aria-hidden="true"></div>
+<nav aria-label="Telas">
+<button id="ant" aria-label="Tela anterior"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+<button id="pro" aria-label="Próxima tela"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+</nav>
+
+<main id="fita" tabindex="0" aria-label="Retrospectiva 2026">
+
+<section class="creme capa"><div class="palco"><div class="col">
+<img class="logo r" src="img/logo.png" alt="Casa das Memórias de Brumadinho"><div class="arte album"><img class="foto r" style="--i:2" src="img/entrada.jpg" alt="Entrada da Casa das Memórias de Brumadinho"></div><h1 class="t r" style="--i:6">Nossa parceria começou no fim do ano.</h1><p class="p r" style="--i:7">Mas já tem história para uma retrospectiva.</p><p class="nota r" style="--i:8">De 19 de outubro a 22 de dezembro de 2026</p>
+</div></div></section>
+
+<section class="preto"><div class="palco"><div class="col">
+<p class="l r" style="--i:0">O perfil da Casa</p><p class="t r" style="--i:1;font-size:calc(12*var(--u))">dobrou de tamanho</p><div class="arte" style="margin:calc(6*var(--u)) 0 0"><div class="casas"><p style="--h:50;--w:32;--q:28%;--c:var(--creme);--s:9;--i:0"><b>570</b>seguidores<br>em outubro</p><p style="--h:100;--w:46;--q:20%;--c:var(--laranja);--s:15;--i:1"><b data-n="1140">1.140</b>seguidores<br>hoje</p></div></div><p class="p r" style="--i:5;margin-top:calc(4*var(--u))"><b>Em pouco mais de dois meses.</b></p>
+</div></div></section>
+
+<section class="azul"><div class="palco"><div class="col">
+<p class="l r" style="--i:0">Os conteúdos chegaram a</p><p class="n r" style="--z:27;--i:1"><span data-n="21250">21.250</span></p><p class="t r" style="--i:2;font-size:calc(11*var(--u))">pessoas</p><div class="arte" style="margin:calc(5*var(--u)) 0 0"><svg class="vila" viewBox="0 0 200 200" aria-hidden="true"><path class="jan" style="--i:0.00" fill="#f09a45" d="M2 18V8L10 1.5L18 8V18Z"/><path class="jan" style="--i:0.06" fill="#f09a45" d="M22 18V8L30 1.5L38 8V18Z"/><path class="jan" style="--i:0.12" fill="#f09a45" d="M42 18V8L50 1.5L58 8V18Z"/><path class="jan" style="--i:0.18" fill="#f09a45" d="M62 18V8L70 1.5L78 8V18Z"/><path class="jan" style="--i:0.24" fill="#f09a45" d="M82 18V8L90 1.5L98 8V18Z"/><path class="jan" style="--i:0.30" fill="#f09a45" d="M102 18V8L110 1.5L118 8V18Z"/><path class="jan" style="--i:0.36" fill="#f09a45" d="M122 18V8L130 1.5L138 8V18Z"/><path class="jan" style="--i:0.42" fill="#f09a45" d="M142 18V8L150 1.5L158 8V18Z"/><path class="jan" style="--i:0.48" fill="#f09a45" d="M162 18V8L170 1.5L178 8V18Z"/><path class="jan" style="--i:0.54" fill="#f09a45" d="M182 18V8L190 1.5L198 8V18Z"/><path class="jan" style="--i:0.60" fill="#f09a45" d="M2 38V28L10 21.5L18 28V38Z"/><path class="jan" style="--i:0.66" fill="#f09a45" d="M22 38V28L30 21.5L38 28V38Z"/><path class="jan" style="--i:0.72" fill="#f09a45" d="M42 38V28L50 21.5L58 28V38Z"/><path class="jan" style="--i:0.78" fill="#f09a45" d="M62 38V28L70 21.5L78 28V38Z"/><path class="jan" style="--i:0.84" fill="#f09a45" d="M82 38V28L90 21.5L98 28V38Z"/><path class="jan" style="--i:0.90" fill="#f09a45" d="M102 38V28L110 21.5L118 28V38Z"/><path class="jan" style="--i:0.96" fill="#f09a45" d="M122 38V28L130 21.5L138 28V38Z"/><path class="jan" style="--i:1.02" fill="#f09a45" d="M142 38V28L150 21.5L158 28V38Z"/><path class="jan" style="--i:1.08" fill="#f09a45" d="M162 38V28L170 21.5L178 28V38Z"/><path class="jan" style="--i:1.14" fill="#f09a45" d="M182 38V28L190 21.5L198 28V38Z"/><path class="jan" style="--i:1.20" fill="#f09a45" d="M2 58V48L10 41.5L18 48V58Z"/><path class="jan" style="--i:1.26" fill="#f09a45" d="M22 58V48L30 41.5L38 48V58Z"/><path class="jan" style="--i:1.32" fill="#f09a45" d="M42 58V48L50 41.5L58 48V58Z"/><path class="jan" style="--i:1.38" fill="#f09a45" d="M62 58V48L70 41.5L78 48V58Z"/><path class="jan" style="--i:1.44" fill="#f09a45" d="M82 58V48L90 41.5L98 48V58Z"/><path class="jan" style="--i:1.50" fill="#f09a45" d="M102 58V48L110 41.5L118 48V58Z"/><path class="jan" style="--i:1.56" fill="#f09a45" d="M122 58V48L130 41.5L138 48V58Z"/><path class="jan" style="--i:1.62" fill="#f09a45" d="M142 58V48L150 41.5L158 48V58Z"/><path class="jan" style="--i:1.68" fill="#f09a45" d="M162 58V48L170 41.5L178 48V58Z"/><path class="jan" style="--i:1.74" fill="#f09a45" d="M182 58V48L190 41.5L198 48V58Z"/><path class="jan" style="--i:1.80" fill="#f09a45" d="M2 78V68L10 61.5L18 68V78Z"/><path class="jan" style="--i:1.86" fill="#f09a45" d="M22 78V68L30 61.5L38 68V78Z"/><path class="jan" style="--i:1.92" fill="#f09a45" d="M42 78V68L50 61.5L58 68V78Z"/><path class="jan" style="--i:1.98" fill="#f09a45" d="M62 78V68L70 61.5L78 68V78Z"/><path class="jan" style="--i:2.04" fill="#f09a45" d="M82 78V68L90 61.5L98 68V78Z"/><path class="jan" style="--i:2.10" fill="#f09a45" d="M102 78V68L110 61.5L118 68V78Z"/><path class="jan" style="--i:2.16" fill="#f09a45" d="M122 78V68L130 61.5L138 68V78Z"/><path class="jan" style="--i:2.22" fill="#f09a45" d="M142 78V68L150 61.5L158 68V78Z"/><path class="jan" style="--i:2.28" fill="#f09a45" d="M162 78V68L170 61.5L178 68V78Z"/><path class="jan" style="--i:2.34" fill="#f09a45" d="M182 78V68L190 61.5L198 68V78Z"/><path class="jan" style="--i:2.40" fill="#f09a45" d="M2 98V88L10 81.5L18 88V98Z"/><path class="jan" style="--i:2.46" fill="#f09a45" d="M22 98V88L30 81.5L38 88V98Z"/><path class="jan" style="--i:2.52" fill="#f09a45" d="M42 98V88L50 81.5L58 88V98Z"/><path class="jan" style="--i:2.58" fill="#f09a45" d="M62 98V88L70 81.5L78 88V98Z"/><path class="jan" style="--i:2.64" fill="#f09a45" d="M82 98V88L90 81.5L98 88V98Z"/><path class="jan" style="--i:2.70" fill="#f09a45" d="M102 98V88L110 81.5L118 88V98Z"/><path class="jan" style="--i:2.76" fill="#f09a45" d="M122 98V88L130 81.5L138 88V98Z"/><path class="jan" style="--i:2.82" fill="#f09a45" d="M142 98V88L150 81.5L158 88V98Z"/><path class="jan" style="--i:2.88" fill="#f09a45" d="M162 98V88L170 81.5L178 88V98Z"/><path class="jan" style="--i:2.94" fill="#f09a45" d="M182 98V88L190 81.5L198 88V98Z"/><path class="jan" style="--i:3.00" fill="#f09a45" d="M2 118V108L10 101.5L18 108V118Z"/><path class="jan" style="--i:3.06" fill="#f09a45" d="M22 118V108L30 101.5L38 108V118Z"/><path class="jan" style="--i:3.12" fill="#f09a45" d="M42 118V108L50 101.5L58 108V118Z"/><path class="jan" style="--i:3.18" fill="#f09a45" d="M62 118V108L70 101.5L78 108V118Z"/><path class="jan" style="--i:3.24" fill="#f09a45" d="M82 118V108L90 101.5L98 108V118Z"/><path class="jan" style="--i:3.30" fill="#ffffff2e" d="M102 118V108L110 101.5L118 108V118Z"/><path class="jan" style="--i:3.36" fill="#ffffff2e" d="M122 118V108L130 101.5L138 108V118Z"/><path class="jan" style="--i:3.42" fill="#ffffff2e" d="M142 118V108L150 101.5L158 108V118Z"/><path class="jan" style="--i:3.48" fill="#ffffff2e" d="M162 118V108L170 101.5L178 108V118Z"/><path class="jan" style="--i:3.54" fill="#ffffff2e" d="M182 118V108L190 101.5L198 108V118Z"/><path class="jan" style="--i:3.60" fill="#ffffff2e" d="M2 138V128L10 121.5L18 128V138Z"/><path class="jan" style="--i:3.66" fill="#ffffff2e" d="M22 138V128L30 121.5L38 128V138Z"/><path class="jan" style="--i:3.72" fill="#ffffff2e" d="M42 138V128L50 121.5L58 128V138Z"/><path class="jan" style="--i:3.78" fill="#ffffff2e" d="M62 138V128L70 121.5L78 128V138Z"/><path class="jan" style="--i:3.84" fill="#ffffff2e" d="M82 138V128L90 121.5L98 128V138Z"/><path class="jan" style="--i:3.90" fill="#ffffff2e" d="M102 138V128L110 121.5L118 128V138Z"/><path class="jan" style="--i:3.96" fill="#ffffff2e" d="M122 138V128L130 121.5L138 128V138Z"/><path class="jan" style="--i:4.02" fill="#ffffff2e" d="M142 138V128L150 121.5L158 128V138Z"/><path class="jan" style="--i:4.08" fill="#ffffff2e" d="M162 138V128L170 121.5L178 128V138Z"/><path class="jan" style="--i:4.14" fill="#ffffff2e" d="M182 138V128L190 121.5L198 128V138Z"/><path class="jan" style="--i:4.20" fill="#ffffff2e" d="M2 158V148L10 141.5L18 148V158Z"/><path class="jan" style="--i:4.26" fill="#ffffff2e" d="M22 158V148L30 141.5L38 148V158Z"/><path class="jan" style="--i:4.32" fill="#ffffff2e" d="M42 158V148L50 141.5L58 148V158Z"/><path class="jan" style="--i:4.38" fill="#ffffff2e" d="M62 158V148L70 141.5L78 148V158Z"/><path class="jan" style="--i:4.44" fill="#ffffff2e" d="M82 158V148L90 141.5L98 148V158Z"/><path class="jan" style="--i:4.50" fill="#ffffff2e" d="M102 158V148L110 141.5L118 148V158Z"/><path class="jan" style="--i:4.56" fill="#ffffff2e" d="M122 158V148L130 141.5L138 148V158Z"/><path class="jan" style="--i:4.62" fill="#ffffff2e" d="M142 158V148L150 141.5L158 148V158Z"/><path class="jan" style="--i:4.68" fill="#ffffff2e" d="M162 158V148L170 141.5L178 148V158Z"/><path class="jan" style="--i:4.74" fill="#ffffff2e" d="M182 158V148L190 141.5L198 148V158Z"/><path class="jan" style="--i:4.80" fill="#ffffff2e" d="M2 178V168L10 161.5L18 168V178Z"/><path class="jan" style="--i:4.86" fill="#ffffff2e" d="M22 178V168L30 161.5L38 168V178Z"/><path class="jan" style="--i:4.92" fill="#ffffff2e" d="M42 178V168L50 161.5L58 168V178Z"/><path class="jan" style="--i:4.98" fill="#ffffff2e" d="M62 178V168L70 161.5L78 168V178Z"/><path class="jan" style="--i:5.04" fill="#ffffff2e" d="M82 178V168L90 161.5L98 168V178Z"/><path class="jan" style="--i:5.10" fill="#ffffff2e" d="M102 178V168L110 161.5L118 168V178Z"/><path class="jan" style="--i:5.16" fill="#ffffff2e" d="M122 178V168L130 161.5L138 168V178Z"/><path class="jan" style="--i:5.22" fill="#ffffff2e" d="M142 178V168L150 161.5L158 168V178Z"/><path class="jan" style="--i:5.28" fill="#ffffff2e" d="M162 178V168L170 161.5L178 168V178Z"/><path class="jan" style="--i:5.34" fill="#ffffff2e" d="M182 178V168L190 161.5L198 168V178Z"/><path class="jan" style="--i:5.40" fill="#ffffff2e" d="M2 198V188L10 181.5L18 188V198Z"/><path class="jan" style="--i:5.46" fill="#ffffff2e" d="M22 198V188L30 181.5L38 188V198Z"/><path class="jan" style="--i:5.52" fill="#ffffff2e" d="M42 198V188L50 181.5L58 188V198Z"/><path class="jan" style="--i:5.58" fill="#ffffff2e" d="M62 198V188L70 181.5L78 188V198Z"/><path class="jan" style="--i:5.64" fill="#ffffff2e" d="M82 198V188L90 181.5L98 188V198Z"/><path class="jan" style="--i:5.70" fill="#ffffff2e" d="M102 198V188L110 181.5L118 188V198Z"/><path class="jan" style="--i:5.76" fill="#ffffff2e" d="M122 198V188L130 181.5L138 188V198Z"/><path class="jan" style="--i:5.82" fill="#ffffff2e" d="M142 198V188L150 181.5L158 188V198Z"/><path class="jan" style="--i:5.88" fill="#ffffff2e" d="M162 198V188L170 181.5L178 188V198Z"/><path class="jan" style="--i:5.94" fill="#ffffff2e" d="M182 198V188L190 181.5L198 188V198Z"/></svg></div><p class="p r" style="--i:5;margin-top:calc(4*var(--u))">É como se <b>mais da metade de Brumadinho</b> tivesse passado pelo perfil.</p><p class="nota r" style="--i:6">População: 38.915 habitantes, Censo 2022, IBGE.</p>
+</div></div></section>
+
+<section class="creme"><div class="palco"><div class="col">
+<p class="l r" style="--i:0">E foram quase</p><p class="n r" style="--z:32;--i:1"><span data-n="76">76</span><small>mil</small></p><p class="t r" style="--i:2;font-size:calc(11*var(--u))">visualizações</p><div class="arte" style="margin:calc(5*var(--u)) 0 0"><div class="barras"><p style="--v:45;--c:var(--laranja);--k:var(--tinta);--i:0"><b>45 <small>mil</small></b>reels</p><p style="--v:20;--c:var(--tinta);--k:var(--creme);--i:1"><b>20 <small>mil</small></b>posts</p><p style="--v:11;--c:var(--azul);--k:#fff;--i:2"><b>11 <small>mil</small></b>stories</p></div></div><p class="p r" style="--i:5;margin-top:calc(4*var(--u))"><b>41,7% a mais</b> do que no período anterior.</p>
+</div></div></section>
+
+<section class="laranja"><div class="palco"><div class="col">
+<p class="t r" style="--i:0;font-size:calc(10*var(--u))">Quem puxou a conversa foi gente de Brumadinho</p><div class="arte" style="margin:calc(5*var(--u)) 0 0"><div class="gente"><a class="foto r" style="--i:2;--g:-1.6deg" href="https://www.instagram.com/reel/DfF1JPgBkUh/" target="_blank" rel="noopener"><img src="img/p-mario.jpg" alt=""><span>Mário Coimbra</span></a><a class="foto r" style="--i:3;--g:1.4deg" href="https://www.instagram.com/reel/Dgx9M_6z6mx/" target="_blank" rel="noopener"><img src="img/p-arnaldo.jpg" alt=""><span>Arnaldo Rodrigues</span></a><a class="foto r" style="--i:4;--g:1.5deg" href="https://www.instagram.com/reel/DgdVLsqBO0l/" target="_blank" rel="noopener"><img src="img/p-raimundo.jpg" alt=""><span>Raimundo</span></a><a class="foto r" style="--i:5;--g:-1.2deg" href="https://www.instagram.com/reel/Dg0MqaqTckN/" target="_blank" rel="noopener"><img src="img/p-irineu.jpg" alt=""><span>Irineu</span></a><a class="foto r" style="--i:6;--g:1.8deg" href="https://www.instagram.com/reel/DfiU46oMQ4j/" target="_blank" rel="noopener"><img src="img/p-natalia.jpg" alt=""><span>Natália</span></a></div></div><p class="p r" style="--i:5;margin-top:calc(4*var(--u))"><b>Histórias contadas</b> por quem viveu cada uma.</p>
+</div></div></section>
+
+<section class="preto"><div class="palco"><div class="col">
+<p class="l r" style="--i:0">O vídeo mais curtido</p><p class="n r" style="--z:29;--i:1"><span data-n="700">700</span></p><p class="t r" style="--i:2;font-size:calc(11*var(--u))">curtidas</p><div class="arte ig"><a class="reel r" style="--i:2" href="https://www.instagram.com/reel/DfF1JPgBkUh/" target="_blank" rel="noopener" aria-label="Abrir o vídeo no Instagram"><img class="mid" src="img/mario.jpg" alt="Mário L. Coimbra no reel sobre o Congado"><span class="rt">Reels</span><svg class="play" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="29"/><path d="M24 18v24l19-12Z"/></svg><span class="lat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 2.500 12.300 2.500 8.800A5 5 0 0 1 12 6.700a5 5 0 0 1 9.500 2.100c0 3.500-2.500 6.700-9.500 11.700Z"/></svg><b>700</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.700 17.200A9.700 9.700 0 1 0 17 20.800l4.200 1Z"/></svg><b>63</b></span><span class="per"><img src="img/avatar.jpg" alt="">casadasmemorias…</span></a></div><p class="p r" style="--i:5"><b>Mário contou a origem do Congado.</b> Só nos primeiros dias, trouxe 156 seguidores.</p>
+</div></div></section>
+
+<section class="azul"><div class="palco"><div class="col">
+<p class="l r" style="--i:0">O vídeo mais comentado</p><p class="n r" style="--z:29;--i:1"><span data-n="139">139</span></p><p class="t r" style="--i:2;font-size:calc(11*var(--u))">comentários</p><div class="arte ig"><a class="reel r" style="--i:2" href="https://www.instagram.com/reel/Dgx9M_6z6mx/" target="_blank" rel="noopener" aria-label="Abrir o vídeo no Instagram"><img class="mid" src="img/arnaldo.jpg" alt="Arnaldo Rodrigues no reel sobre o KLB"><span class="rt">Reels</span><svg class="play" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="29"/><path d="M24 18v24l19-12Z"/></svg><span class="lat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 2.500 12.300 2.500 8.800A5 5 0 0 1 12 6.700a5 5 0 0 1 9.500 2.100c0 3.500-2.500 6.700-9.500 11.700Z"/></svg><b>522</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.700 17.200A9.700 9.700 0 1 0 17 20.800l4.200 1Z"/></svg><b>139</b></span><span class="per"><img src="img/avatar.jpg" alt="">casadasmemorias…</span></a></div><p class="p r" style="--i:5"><b>Arnaldo lembrou o dia em que o KLB não veio</b> a Brumadinho.</p>
+</div></div></section>
+
+<section class="preto"><div class="palco"><div class="col">
+<p class="l r" style="--i:0">Os seguidores aparecem mais</p><p class="t r" style="--i:1;font-size:calc(12.5*var(--u))">das 18h às 21h</p><div class="arte" style="margin:calc(6*var(--u)) 0 0"><svg class="vila" viewBox="0 0 200 290" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><circle cx="172" cy="30" r="15" fill="#f4ecde"/><path fill="#e08a35" d="M20 290V88L100 24L180 88V290Z"/><rect class="jan" style="--i:0" x="83" y="92" width="34" height="40" fill="#ffc777"/><rect class="jan" style="--i:1" x="50" y="150" width="34" height="40" fill="#ffc777"/><rect class="jan" style="--i:2" x="116" y="150" width="34" height="40" fill="#ffc777"/><rect class="jan" style="--i:3" x="50" y="206" width="34" height="40" fill="#ffc777"/><rect class="jan" style="--i:4" x="116" y="206" width="34" height="40" fill="#ffc777"/><path fill="#1c1713" d="M82 290V258H118V290Z"/></svg></div><p class="p r" style="--i:5;margin-top:calc(4*var(--u))">Principalmente <b>no domingo, na segunda e na quinta</b>.</p>
+</div></div></section>
+
+<section class="laranja"><div class="palco"><div class="col">
+<h2 class="t r" style="font-size:calc(21*var(--u));line-height:.98">Que venha 2027!</h2><div class="marca"><svg class="linha" viewBox="0 0 700 760" preserveAspectRatio="none" stroke="#efac66" aria-hidden="true"><path pathLength="1" vector-effect="non-scaling-stroke" d="M37 752V273L345 10L662 281V752H176V40L492 307V430"/><path pathLength="1" vector-effect="non-scaling-stroke" d="M284 752V580H415V752"/></svg></div><div class="base"></div><div class="fim r" style="--i:4;color:var(--tinta)"><p class="l"><b>Obrigada pela parceria.</b></p><p class="l" style="margin-top:calc(1.5*var(--u))">Com carinho,</p><img src="img/fradesign.png" alt="Fradesign" style="width:calc(60*var(--u));margin:calc(3*var(--u)) 0 0 calc(-2.5*var(--u))"></div>
+</div></div></section>
+</main>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const fita = $('#fita'), telas = $$('section');
+$('#barra').innerHTML = telas.map(() => '<i></i>').join('');
+const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+if (!calmo) document.documentElement.classList.add('anim');
+let atual = 0;
+const alvo = +(location.hash.match(/^#tela-(\d+)$/) || [])[1];
+if (alvo) requestAnimationFrame(() => fita.scrollTo({left: (alvo - 1) * fita.clientWidth, behavior: 'instant'}));
+const vai = n => { n = Math.max(0, Math.min(telas.length - 1, n)); fita.scrollTo({left: n * fita.clientWidth, behavior: calmo ? 'auto' : 'smooth'}); };
+
+const conta = el => {
+  const f = +el.dataset.n, d = el.dataset.n.includes('.') ? 1 : 0, t0 = performance.now();
+  const txt = v => v.toLocaleString('pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always'});
+  const passo = t => { const p = Math.min(1, (t - t0) / 1300); el.textContent = txt(f * (1 - (1 - p) ** 4)); if (p < 1) requestAnimationFrame(passo); };
+  requestAnimationFrame(passo);
+};
+const olha = new IntersectionObserver(es => { for (const x of es) if (x.isIntersecting) {
+  const s = x.target; atual = telas.indexOf(s);
+  $$('#barra i').forEach((b, i) => b.classList.toggle('v', i <= atual));
+  $('#barra').style.setProperty('--bt', s.matches('.azul,.preto') ? '#fff' : '#1c1713');
+  $('#ant').disabled = !atual; $('#pro').disabled = atual === telas.length - 1;
+  if (!s.classList.contains('on')) { s.classList.add('on'); if (!calmo) $$('[data-n]', s).forEach(conta); }
+} }, {root: fita, threshold: .6});
+telas.forEach(s => olha.observe(s));
+
+$('#ant').onclick = () => vai(atual - 1);
+$('#pro').onclick = () => vai(atual + 1);
+fita.onclick = ev => { if (ev.target.closest('a,button')) return; vai(atual + (ev.clientX < innerWidth * .3 ? -1 : 1)); };
+addEventListener('keydown', ev => {
+  const k = {ArrowRight: 1, ' ': 1, PageDown: 1, ArrowLeft: -1, PageUp: -1}[ev.key];
+  if (!k || (ev.key === ' ' && ev.target.closest('a,button'))) return;
+  ev.preventDefault(); vai(atual + k);
+});
+addEventListener('resize', () => fita.scrollTo({left: atual * fita.clientWidth, behavior: 'instant'}));
+}
+</script>
+</body>
+</html>
